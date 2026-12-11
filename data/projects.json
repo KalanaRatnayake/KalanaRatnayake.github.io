@@ -1,0 +1,807 @@
+[
+  {
+    "group": "Current work",
+    "title": "Fabric",
+    "description": "A ROS 2 behaviour planning system for coordinating capabilities through execution plans.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/fabric",
+    "linkLabel": "View repository",
+    "id": "fabric"
+  },
+  {
+    "group": "Current work",
+    "title": "Capabilities2",
+    "description": "A ROS 2 skill-based framework for coordinating robot capabilities and human-robot interaction.",
+    "role": "Co-collaborator",
+    "url": "https://github.com/CollaborativeRoboticsLab/capabilities2",
+    "linkLabel": "View repository",
+    "id": "capabilities2"
+  },
+  {
+    "group": "Current work",
+    "title": "Robot capabilities and platforms",
+    "description": "ROS 2 capabilities and robot stacks supporting navigation, manipulation and mobile robots.",
+    "role": "Maintainer",
+    "url": "https://collaborativeroboticslab.github.io/team/kalana_ratnayake/",
+    "linkLabel": "Explore repositories",
+    "id": "robot-capabilities"
+  },
+  {
+    "group": "Past work",
+    "title": "Xavier",
+    "description": "Multi-robot 3D area exploration and an unmanned ground vehicle for unstructured environments.",
+    "image": "/projects/content/xavier/Xavier_1.png",
+    "id": "xavier",
+    "details": {
+      "subtitle": "Multi-robot 3D Area Exploration",
+      "blocks": [
+        {
+          "type": "figure",
+          "images": [
+            {
+              "src": "/projects/content/xavier/Xavier_1.png",
+              "alt": "high level design of the system",
+              "sources": [
+                {
+                  "media": "(max-width: 480px)",
+                  "srcset": "/projects/content/xavier/Xavier_1-480.webp"
+                },
+                {
+                  "media": "(max-width: 800px)",
+                  "srcset": "/projects/content/xavier/Xavier_1-800.webp"
+                },
+                {
+                  "media": "(max-width: 1400px)",
+                  "srcset": "/projects/content/xavier/Xavier_1-1400.webp"
+                }
+              ]
+            }
+          ],
+          "caption": "Map Merging example"
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "Tech Stack:",
+              "strong": true
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Robot Operating System (ROS)",
+              "href": "https://www.ros.org/"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Octomap Library",
+              "href": "https://octomap.github.io/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "This project focuses on building a UGV suitable for spaces such as construction sites, storage yards, production floor warehouses, post-disaster environments etc. This is done as a contribution for a new startup focusing on developing robotic systems for above mentioned environments with applications in asset management and area inspection. "
+            },
+            {
+              "text": "More details",
+              "href": "https://uom.lk/cse/labs/IntelliSense/projects"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "group": "Past work",
+    "title": "Master's research",
+    "description": "Navigation planning for multi-robot exploration using volumetric data.",
+    "image": "/projects/content/msc-project/multi_robot_system_robot.jpg",
+    "id": "msc-project",
+    "details": {
+      "subtitle": "Navigation Planning For A Multi Robot System Exploring An Unknown Environment Supported By Volumetric Data",
+      "blocks": [
+        {
+          "type": "figure",
+          "images": [
+            {
+              "src": "/projects/content/msc-project/intended_use.jpg",
+              "alt": "high level design of the system",
+              "sources": [
+                {
+                  "media": "(max-width: 480px)",
+                  "srcset": "/projects/content/msc-project/intended_use-480.webp"
+                },
+                {
+                  "media": "(max-width: 800px)",
+                  "srcset": "/projects/content/msc-project/intended_use-800.webp"
+                },
+                {
+                  "media": "(max-width: 1400px)",
+                  "srcset": "/projects/content/msc-project/intended_use-1400.webp"
+                }
+              ]
+            }
+          ],
+          "caption": "High level system design"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Introduction"
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "Tech Stack:",
+              "strong": true
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Robot Operating System (ROS)",
+              "href": "https://www.ros.org/"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Octomap Library",
+              "href": "https://octomap.github.io/"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Turtlebot system",
+              "href": "https://www.turtlebot.com/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "The research project focuses on building a multi-robot exploration system to explore unknown environments. The system contains the following components,"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "parts": [
+                {
+                  "text": "Client System "
+                },
+                {
+                  "text": " "
+                }
+              ],
+              "items": [
+                {
+                  "parts": [
+                    {
+                      "text": "Exploration Module"
+                    }
+                  ]
+                },
+                {
+                  "parts": [
+                    {
+                      "text": "Planning Module"
+                    }
+                  ]
+                },
+                {
+                  "parts": [
+                    {
+                      "text": "Control Module"
+                    }
+                  ]
+                },
+                {
+                  "parts": [
+                    {
+                      "text": "Client Module"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "parts": [
+                {
+                  "text": "Server System"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "links": [
+            {
+              "label": "Download PDF",
+              "url": "/projects/content/msc-project/Navigation_Planning_For_A_Multi_Robot_System_Exploring_An_Unknown_Environment_Supported_By_Volumetric_Data.pdf"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Client System"
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "This is the system that runs on the robot. This system collects data from the environment and shares them with the server system while navigating and exploring at the same time."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "images": [
+            {
+              "src": "/projects/content/msc-project/multi_robot_system_robot.jpg",
+              "alt": "Client System",
+              "sources": [
+                {
+                  "media": "(max-width: 480px)",
+                  "srcset": "/projects/content/msc-project/multi_robot_system_robot-480.webp"
+                },
+                {
+                  "media": "(max-width: 800px)",
+                  "srcset": "/projects/content/msc-project/multi_robot_system_robot-800.webp"
+                },
+                {
+                  "media": "(max-width: 1400px)",
+                  "srcset": "/projects/content/msc-project/multi_robot_system_robot-1400.webp"
+                }
+              ]
+            }
+          ],
+          "caption": "Client side system that controls the robot"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Exploration Module"
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "The Exploration module analyses a predefined area of the voxel map of the environment by clustering it into groups. This area’s dimensions can change based on the exploration goals calculated and assigned by the server. Each cluster is evaluated to identify the occupied voxel percentage. If it is above a pre-defined threshold, it is considered an unexplored cluster. Once all the clusters are identified, the closest cluster to the robot position is selected as the exploration target. The following image contains the design of this module."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "images": [
+            {
+              "src": "/projects/content/msc-project/explorationModuleMulti.jpg",
+              "alt": "Exploration Module",
+              "sources": [
+                {
+                  "media": "(max-width: 480px)",
+                  "srcset": "/projects/content/msc-project/explorationModuleMulti-480.webp"
+                },
+                {
+                  "media": "(max-width: 800px)",
+                  "srcset": "/projects/content/msc-project/explorationModuleMulti-800.webp"
+                },
+                {
+                  "media": "(max-width: 1400px)",
+                  "srcset": "/projects/content/msc-project/explorationModuleMulti-1400.webp"
+                }
+              ]
+            }
+          ],
+          "caption": "Exploration Module Design"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Planning Module"
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "The planning module functions as the control unit of the system in addition to performing path planning. It requests the exploration goal from the exploration module and also receives the goal calculated by the server through the client module. After selecting on goal, it calculates a 2D map of the environment by down projecting the 3D voxel map of the environment. Then it uses the robot’s position, selected goal, and calculated 2D map to calculate a path. Then it issues control instructions to Control Module to move the robot. The following image explains the design of this module."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "images": [
+            {
+              "src": "/projects/content/msc-project/planningModuleMulti.jpg",
+              "alt": "Planning Module",
+              "sources": [
+                {
+                  "media": "(max-width: 480px)",
+                  "srcset": "/projects/content/msc-project/planningModuleMulti-480.webp"
+                },
+                {
+                  "media": "(max-width: 800px)",
+                  "srcset": "/projects/content/msc-project/planningModuleMulti-800.webp"
+                },
+                {
+                  "media": "(max-width: 1400px)",
+                  "srcset": "/projects/content/msc-project/planningModuleMulti-1400.webp"
+                }
+              ]
+            }
+          ],
+          "caption": "Planning Module Design"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Control Module"
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "This module controls the robot as requested by the Planning Module. Supports 3 basic movements, Forward, Backward, and Rotation. In addition to that, also receives SLAM tf data and odometry data from respective ROS nodes to continuously track the position. The following image shows the design of this module."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "images": [
+            {
+              "src": "/projects/content/msc-project/controlModuleMulti.jpg",
+              "alt": "Control Module",
+              "sources": [
+                {
+                  "media": "(max-width: 480px)",
+                  "srcset": "/projects/content/msc-project/controlModuleMulti-480.webp"
+                },
+                {
+                  "media": "(max-width: 800px)",
+                  "srcset": "/projects/content/msc-project/controlModuleMulti-800.webp"
+                },
+                {
+                  "media": "(max-width: 1400px)",
+                  "srcset": "/projects/content/msc-project/controlModuleMulti-1400.webp"
+                }
+              ]
+            }
+          ],
+          "caption": "Control Module"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Client Module"
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "This module communicates with the server. Once it receives a goal from the server, it calculates the area dimensions accordingly and updates other modules Following image shows the design of this module."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "images": [
+            {
+              "src": "/projects/content/msc-project/client_receive.jpg",
+              "alt": "Client module receive",
+              "sources": [
+                {
+                  "media": "(max-width: 480px)",
+                  "srcset": "/projects/content/msc-project/client_receive-480.webp"
+                },
+                {
+                  "media": "(max-width: 800px)",
+                  "srcset": "/projects/content/msc-project/client_receive-800.webp"
+                },
+                {
+                  "media": "(max-width: 1400px)",
+                  "srcset": "/projects/content/msc-project/client_receive-1400.webp"
+                }
+              ]
+            },
+            {
+              "src": "/projects/content/msc-project/client_send.jpg",
+              "alt": "Client module send",
+              "sources": [
+                {
+                  "media": "(max-width: 480px)",
+                  "srcset": "/projects/content/msc-project/client_send-480.webp"
+                },
+                {
+                  "media": "(max-width: 800px)",
+                  "srcset": "/projects/content/msc-project/client_send-800.webp"
+                },
+                {
+                  "media": "(max-width: 1400px)",
+                  "srcset": "/projects/content/msc-project/client_send-1400.webp"
+                }
+              ]
+            }
+          ],
+          "caption": "Client Module data receiving and sending functionality"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Server System"
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "The Server system receives data from all the robots through client modules on each robot. The server merges the maps from all the robots and analyses the derived voxel map of the environment by clustering it into groups. Each cluster is evaluated to identify the occupied voxel percentage. If it is above a pre-defined threshold, it is considered an unexplored cluster. Once all the clusters are identified, clusters are assigned to robots based on the distance between each other. From clusters assigned to a robot, the closes cluster to the robot is selected as the exploration target for that robot and gets transmitted to the robot via the control module. The following image shows the design of this system."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "images": [
+            {
+              "src": "/projects/content/msc-project/server_high_level.jpg",
+              "alt": "Server system",
+              "sources": [
+                {
+                  "media": "(max-width: 480px)",
+                  "srcset": "/projects/content/msc-project/server_high_level-480.webp"
+                },
+                {
+                  "media": "(max-width: 800px)",
+                  "srcset": "/projects/content/msc-project/server_high_level-800.webp"
+                },
+                {
+                  "media": "(max-width: 1400px)",
+                  "srcset": "/projects/content/msc-project/server_high_level-1400.webp"
+                }
+              ]
+            }
+          ],
+          "caption": "Server System"
+        }
+      ]
+    }
+  },
+  {
+    "group": "Past work",
+    "title": "Undergraduate research",
+    "description": "A motion planner for exploring unknown rough terrain.",
+    "image": "/projects/content/final-year-project/data_flow_diagram.png",
+    "id": "final-year-project",
+    "details": {
+      "subtitle": "Motion Planner To Explore Unknown Rough Terrain",
+      "blocks": [
+        {
+          "type": "figure",
+          "images": [
+            {
+              "src": "/projects/content/final-year-project/data_flow_diagram.png",
+              "alt": "high level design of the system",
+              "sources": [
+                {
+                  "media": "(max-width: 480px)",
+                  "srcset": "/projects/content/final-year-project/data_flow_diagram-480.webp"
+                },
+                {
+                  "media": "(max-width: 800px)",
+                  "srcset": "/projects/content/final-year-project/data_flow_diagram-800.webp"
+                },
+                {
+                  "media": "(max-width: 1400px)",
+                  "srcset": "/projects/content/final-year-project/data_flow_diagram-1400.webp"
+                }
+              ]
+            }
+          ],
+          "caption": "Navigation system design"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Introduction"
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "Tech Stack:",
+              "strong": true
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Robot Operating System (ROS)",
+              "href": "https://www.ros.org/"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Octomap Library",
+              "href": "https://octomap.github.io/"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Turtlebot system",
+              "href": "https://www.turtlebot.com/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "The research project “Motion planner to explore unknown rough terrain” is focused on building a motion planner for wheeled robot systems to explore unknown terrains. The system contains 4 components,"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "parts": [
+                {
+                  "text": "Goal Identifier"
+                }
+              ]
+            },
+            {
+              "parts": [
+                {
+                  "text": "Path Planner"
+                }
+              ]
+            },
+            {
+              "parts": [
+                {
+                  "text": "Velocity Controller"
+                }
+              ]
+            },
+            {
+              "parts": [
+                {
+                  "text": "Ground Evaluator"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "links": [
+            {
+              "label": "Download PDF",
+              "url": "/projects/content/final-year-project/Motion_Planner_To_Explore_Unknown_Rough_Terrain.pdf"
+            },
+            {
+              "label": "Codebase",
+              "url": "https://github.com/KalanaRatnayake/oens"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Goal Identifier"
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "The Goal Identifier subsystem analyses the voxel map of the environment by clustering it into groups. Each group is evaluated to identify the occupied voxel percentage. If it is above a pre-defined threshold, it is considered an unexplored cluster. Once all the clusters are identified, the closest cluster to the robot position is selected as the exploration target. The following image contains the design of this subsystem."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "images": [
+            {
+              "src": "/projects/content/final-year-project/goal_identifier.png",
+              "alt": "Goal Identifier system",
+              "sources": [
+                {
+                  "media": "(max-width: 480px)",
+                  "srcset": "/projects/content/final-year-project/goal_identifier-480.webp"
+                },
+                {
+                  "media": "(max-width: 800px)",
+                  "srcset": "/projects/content/final-year-project/goal_identifier-800.webp"
+                },
+                {
+                  "media": "(max-width: 1400px)",
+                  "srcset": "/projects/content/final-year-project/goal_identifier-1400.webp"
+                }
+              ]
+            }
+          ],
+          "caption": "Goal Identifier Subsystem"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Path Planner"
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "The path planner calculates a 2D map of the environment by down projecting the 3D voxel map of the environment. Then it uses the robot’s position, goal position calculated by the Goal Identifier subsystem, and calculated 2D map to calculate a path. The following image explains the design of this subsystem."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "images": [
+            {
+              "src": "/projects/content/final-year-project/path_planner.png",
+              "alt": "Path Planner system",
+              "sources": [
+                {
+                  "media": "(max-width: 480px)",
+                  "srcset": "/projects/content/final-year-project/path_planner-480.webp"
+                },
+                {
+                  "media": "(max-width: 800px)",
+                  "srcset": "/projects/content/final-year-project/path_planner-800.webp"
+                },
+                {
+                  "media": "(max-width: 1400px)",
+                  "srcset": "/projects/content/final-year-project/path_planner-1400.webp"
+                }
+              ]
+            }
+          ],
+          "caption": "Path Planner Subsystem"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Velocity Controller"
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "This sub-system controls the robot as requested by the Path Planner Sub system. Supports 3 basic movements, Forward, Backward, and Rotation. The following image shows the design of this sub-system."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "images": [
+            {
+              "src": "/projects/content/final-year-project/velocity_controller.png",
+              "alt": "Velocity Controller system",
+              "sources": [
+                {
+                  "media": "(max-width: 480px)",
+                  "srcset": "/projects/content/final-year-project/velocity_controller-480.webp"
+                },
+                {
+                  "media": "(max-width: 800px)",
+                  "srcset": "/projects/content/final-year-project/velocity_controller-800.webp"
+                },
+                {
+                  "media": "(max-width: 1400px)",
+                  "srcset": "/projects/content/final-year-project/velocity_controller-1400.webp"
+                }
+              ]
+            }
+          ],
+          "caption": "Goal Identifier Subsystem"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Ground Evaluator"
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "This subsystem uses camera images to identify water puddles in the ground. Was not integrated into the final system."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "group": "Past work",
+    "title": "FabVis",
+    "description": "A machine-vision-based fabric quality inspection system.",
+    "image": "/projects/content/fabvis/FabVis2_0.png",
+    "id": "fabvis",
+    "details": {
+      "subtitle": "Machine Vision based Fabric Quality Inspection System",
+      "blocks": [
+        {
+          "type": "figure",
+          "images": [
+            {
+              "src": "/projects/content/fabvis/FabVis2_0.png",
+              "alt": "high level design of the system",
+              "sources": [
+                {
+                  "media": "(max-width: 480px)",
+                  "srcset": "/projects/content/fabvis/FabVis2_0-480.webp"
+                },
+                {
+                  "media": "(max-width: 800px)",
+                  "srcset": "/projects/content/fabvis/FabVis2_0-800.webp"
+                },
+                {
+                  "media": "(max-width: 1400px)",
+                  "srcset": "/projects/content/fabvis/FabVis2_0-1400.webp"
+                }
+              ]
+            }
+          ],
+          "caption": "Comparison between our system and existing system"
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "Tech Stack:",
+              "strong": true
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Darknet",
+              "href": "https://github.com/AlexeyAB/darknet"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "QT",
+              "href": "https://www.qt.io/"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "SpinnakerSDK",
+              "href": "https://www.flir.eu/products/spinnaker-sdk/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "parts": [
+            {
+              "text": "This project is to develop an automated fabric quality inspection machine using computer vision and machine learning. A prototype is being implemented using an array of industrial inspection cameras that are interfaced for parallel acquisition of images, image processing software on parallel processors, image classification using a state-of-the-art classifier, and web-based control, monitoring, and reporting. "
+            },
+            {
+              "text": "More details",
+              "href": "https://uom.lk/cse/labs/IntelliSense/projects"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

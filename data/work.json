@@ -1,0 +1,74 @@
+[
+  {
+    "id": "cs4352-robotics-and-automation",
+    "year": 2021,
+    "institution": "University of Moratuwa",
+    "type": "University practicals",
+    "title": "CS4352 – Robotics and Automation",
+    "description": "Practical sessions for the University of Moratuwa robotics module.",
+    "image": "/working/content/cs4352-robotics-and-automation/cover.png",
+    "introduction": "Conducted practicals for the module CS4352 - Robotics and Automation as the assigned Visiting Instructor. This module is offered during the 8th semester of the Computer Science and Engineering degree offered by the Department of Computer Science and Engineering of the University of Moratuwa.",
+    "resources": [
+      {
+        "title": "Practical examples",
+        "links": [
+          { "label": "Repository", "url": "https://github.com/IntellisenseLab/CS4352-Practicals" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "acm-ros-introduction",
+    "year": 2020,
+    "institution": "University of Moratuwa",
+    "type": "Workshop series",
+    "title": "ROS Introduction",
+    "description": "An online workshop series introducing ROS concepts and hands-on examples.",
+    "image": "/working/content/acm-ros-introduction/cover.png",
+    "introduction": "This online workshop series was conducted on behalf of the ACM Student Chapter of the University of Moratuwa. It introduces ROS basic concepts to students and gives them hands-on experience using ROS through GitHub-based examples.",
+    "resources": [
+      {
+        "title": "Workshop materials",
+        "links": [
+          { "label": "Repository", "url": "https://github.com/IntellisenseLab/ROS-Introduction" },
+          { "label": "Video playlist", "url": "https://www.youtube.com/watch?v=GO0jsZix18k&list=PLfOXX2viEAvHrDi8QMmOrAGCTWxzGnrt2" }
+        ]
+      },
+      {
+        "title": "Robotics And ROS",
+        "links": [
+          { "label": "PDF", "url": "/working/content/acm-ros-introduction/Session_1.pdf" },
+          { "label": "Video", "url": "https://www.youtube.com/watch?v=GO0jsZix18k&list=PLfOXX2viEAvHrDi8QMmOrAGCTWxzGnrt2&index=1" }
+        ]
+      },
+      {
+        "title": "Communication infrastructure in ROS (Part 01)",
+        "links": [
+          { "label": "PDF", "url": "/working/content/acm-ros-introduction/Session_2.pdf" },
+          { "label": "Video", "url": "https://www.youtube.com/watch?v=GfUcsottFmU&list=PLfOXX2viEAvHrDi8QMmOrAGCTWxzGnrt2&index=2" }
+        ]
+      },
+      {
+        "title": "Communication infrastructure in ROS (Part 02)",
+        "links": [
+          { "label": "PDF", "url": "/working/content/acm-ros-introduction/Session_3.pdf" },
+          { "label": "Video", "url": "https://www.youtube.com/watch?v=ykdC1bTN8NA&list=PLfOXX2viEAvHrDi8QMmOrAGCTWxzGnrt2&index=3" }
+        ]
+      },
+      {
+        "title": "Robot specific infrastructure of ROS",
+        "links": [
+          { "label": "PDF", "url": "/working/content/acm-ros-introduction/Session_4.pdf" },
+          { "label": "Video", "url": "https://www.youtube.com/watch?v=IK_QbCxff0o&list=PLfOXX2viEAvHrDi8QMmOrAGCTWxzGnrt2&index=4" }
+        ]
+      },
+      {
+        "title": "Development tools available in ROS",
+        "links": [
+          { "label": "PDF", "url": "/working/content/acm-ros-introduction/Session_5.pdf" },
+          { "label": "Video", "url": "https://www.youtube.com/watch?v=XOZy1K1ghbc&list=PLfOXX2viEAvHrDi8QMmOrAGCTWxzGnrt2&index=5" }
+        ]
+      }
+    ]
+  }
+]

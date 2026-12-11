@@ -1,0 +1,85 @@
+[
+  {
+    "year": 2026,
+    "type": "Conference paper",
+    "title": "A Generative Partially Specified Finite State Machine Approach to Complex Behaviour Planning",
+    "authors": "K. Ratnayake, M. Pritchard, D. Hinwood, M. Jayasuriya and D. Herath",
+    "venue": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 10488–10495",
+    "url": "https://doi.org/10.1109/IROS61738.2026.11776437",
+    "linkLabel": "DOI",
+    "arxiv": "https://arxiv.org/abs/2607.15674",
+    "bibtex": "@INPROCEEDINGS{11776437,\n  author={Ratnayake, Kalana and Pritchard, Michael and Hinwood, David and Jayasuriya, Maleen and Herath, Damith},\n  booktitle={2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},\n  title={A Generative Partially Specified Finite State Machine Approach to Complex Behaviour Planning},\n  year={2026},\n  volume={},\n  number={},\n  pages={10488-10495},\n  keywords={Modeling;Planning;Fabrics;Large language models;Robots;Printing;Trees (botanical);Vegetation;Pediatrics;Conferences;behaviour planning;ROS2;generative behaviour planning;generative finite state machine;behaviour-based robot control;neurosymbolic architecture},\n  doi={10.1109/IROS61738.2026.11776437}}"
+  },
+  {
+    "year": 2025,
+    "type": "Conference paper",
+    "title": "Capabilities2 for ROS2: Advanced Skill-Based Control for Human-Robot Interaction",
+    "authors": "M. Pritchard, K. Ratnayake, B. Gamage, M. Jayasuriya and D. Herath",
+    "venue": "2025 20th ACM/IEEE International Conference on Human-Robot Interaction (HRI), pp. 1067–1071",
+    "url": "https://doi.org/10.1109/HRI61500.2025.10973863",
+    "linkLabel": "DOI",
+    "bibtex": "@INPROCEEDINGS{10973863,\n  author={Pritchard, Michael and Ratnayake, Kalana and Gamage, Buddhi and Jayasuriya, Maleen and Herath, Damith},\n  booktitle={2025 20th ACM/IEEE International Conference on Human-Robot Interaction (HRI)},\n  title={Capabilities2 for ROS2: Advanced Skill-Based Control for Human-Robot Interaction},\n  year={2025},\n  volume={},\n  number={},\n  pages={1067-1071},\n  keywords={Runtime;Databases;Operating systems;Human-robot interaction;Machine learning;Collaborative robots;Planning;Mobile robots;Robots;Interoperability;capability;interface;provider;communication;service;ROS2;API;package;skill;task;HRI},\n  doi={10.1109/HRI61500.2025.10973863}}"
+  },
+  {
+    "year": 2022,
+    "type": "National patent",
+    "title": "Computer Vision Based Multi-spectral Automatic Fabric Quality Inspection Machine with Physical Color Referencing",
+    "authors": "S. Sooriyaarachchi, C. Gamage, C. De Silva, S. Pallemulla, S. Dharmaratna, S. Ranathunga, A. Jayasena, K. Ratnayake and S. Kahawala",
+    "venue": "LK/P/13468",
+    "bibtex": "@patent{designPatentFabVis,\n\tauthor        = {Sooriyaarachchi, Sulochana and Gamage, Chandana and De Silva, Chathura and Pallemulla, Sajith and Dharmaratna, Suresh and Ranathunga, Shashikala and Jayasena, Aruna and Ratnayake, Kalana and Kahawala, Sachin},\n\taddress       = {Sri Lanka},\n\ttitle         = {Computer Vision Based Multi-spectral Automatic Fabric Quality Inspection Machine with Physical Color Referencing},\n\tnationality   = {Sri Lankan},\n\tnumber        = {LK/P/13468},\n\tdayfiled      = {09},\n\tmonthfiled    = {Apr},\n\tyearfiled     = {2021},\n\tmonth         = {March},\n\tyear          = {2022},\n\tabbr          = {National Patent},\n\tbibtex_show   = {true}\n}"
+  },
+  {
+    "year": 2021,
+    "type": "Master's thesis",
+    "title": "Navigation Planning For A Multi Robot System Exploring An Unknown Environment Supported By Volumetric Data",
+    "authors": "K. Ratnayake",
+    "venue": "University of Moratuwa",
+    "url": "/projects/content/msc-project/Navigation_Planning_For_A_Multi_Robot_System_Exploring_An_Unknown_Environment_Supported_By_Volumetric_Data.pdf",
+    "linkLabel": "PDF",
+    "bibtex": "@mastersthesis{Ratnayake2021,\n    author      = {Ratnayake, Kalana},\n    title       = {Navigation Planning For A Multi Robot System Exploring An Unknown Environment Supported By Volumetric Data},\n    address     = {Sri Lanka},\n    month       = {December},\n    year        = {2021},\n    school      = {University of Moratuwa, Faculty of Engineering},\n    abbr        = {Master's Thesis},\n    pdf         = {Navigation_Planning_For_A_Multi_Robot_System_Exploring_An_Unknown_Environment_Supported_By_Volumetric_Data.pdf},\n    bibtex_show = {true}\n}"
+  },
+  {
+    "year": 2021,
+    "type": "Conference paper",
+    "title": "OENS: An Octomap Based Exploration and Navigation System",
+    "authors": "K. Ratnayake, S. Sooriyaarachchi and C. Gamage",
+    "venue": "2021 5th International Conference on Robotics and Automation Sciences (ICRAS), pp. 230–234",
+    "url": "https://doi.org/10.1109/ICRAS52289.2021.9476592",
+    "linkLabel": "DOI",
+    "bibtex": "@inproceedings{9476592,\n    booktitle   = {2021 5th International Conference on Robotics and Automation Sciences (ICRAS)},\n    author      = {Ratnayake, Kalana and Sooriyaarachchi, Sulochana and Gamage, Chandana},\n    title       = {OENS: An Octomap Based Exploration and Navigation System}, \n    year        = {2021},\n    pages       = {230-234},\n    doi         = {10.1109/ICRAS52289.2021.9476592},\n    abbr        = {ICRAS 2021},\n    html        = {https://ieeexplore.ieee.org/document/9476592},\n    bibtex_show = {true}\n}"
+  },
+  {
+    "year": 2021,
+    "type": "National patent",
+    "title": "A Robotic Device for Autonomous Navigation in Unstructured Cluttered Environment",
+    "authors": "K. Ratnayake, C. Gamage and S. Sooriyaarachchi",
+    "venue": "LK/P/21836",
+    "bibtex": "@patent{localPatentXavier,\n\tauthor        = {Ratnayake, Kalana and Gamage, Chandana and Sooriyaarachchi, Sulochana},\n\taddress       = {Sri Lanka},\n\ttitle         = {A Robotic Device for Autonomous Navigation in Unstructured Cluttered Environment},\n\tnationality   = {Sri Lankan},\n\tnumber        = {LK/P/21836},\n\tdayfiled      = {28},\n\tmonthfiled    = {Jun},\n\tyearfiled     = {2021},\n\tmonth         = {June},\n\tyear          = {2021},\n\tabbr          = {National Patent},\n\tbibtex_show   = {true}\n}"
+  },
+  {
+    "year": 2021,
+    "type": "PCT application",
+    "title": "Method and Apparatus for Detecting Surface Defects",
+    "authors": "S. Sooriyaarachchi, C. Gamage, C. De Silva, S. Pallemulla, S. Dharmaratna, S. Ranathunga, A. Jayasena, K. Ratnayake and S. Kahawala",
+    "venue": "PCT/IB2021/052945",
+    "bibtex": "@patent{PCTFabVisSystem,\n\tauthor        = {Sooriyaarachchi, Sulochana and Gamage, Chandana and De Silva, Chathura and Pallemulla, Sajith and Dharmaratna, Suresh and Ranathunga, Shashikala and Jayasena, Aruna and Ratnayake, Kalana and Kahawala, Sachin},\n\taddress       = {Sri Lanka},\n\ttitle         = {Method and Apparatus for Detecting Surface Defects},\n\tnationality   = {Sri Lankan},\n\tnumber        = {PCT/IB2021/052945},\n\tdayfiled      = {09},\n\tmonthfiled    = {Apr},\n\tyearFiled     = {2021},\n\tmonth         = {April},\n\tyear          = {2021},\n\tabbr          = {PCT Application},\n\tbibtex_show   = {true}\n}"
+  },
+  {
+    "year": 2021,
+    "type": "National patent",
+    "title": "Method and Apparatus for Detecting Surface Defects",
+    "authors": "S. Sooriyaarachchi, C. Gamage, C. De Silva, S. Pallemulla, S. Dharmaratna, S. Ranathunga, A. Jayasena, K. Ratnayake and S. Kahawala",
+    "venue": "LK/P/21709",
+    "bibtex": "@patent{localFabVisSystem,\n\tauthor        = {Sooriyaarachchi, Sulochana and Gamage, Chandana and De Silva, Chathura and Pallemulla, Sajith and Dharmaratna, Suresh and Ranathunga, Shashikala and Jayasena, Aruna and Ratnayake, Kalana and Kahawala, Sachin},\n\taddress       = {Sri Lanka},\n\ttitle         = {Method and Apparatus for Detecting Surface Defects},\n\tnationality   = {Sri Lankan},\n\tnumber        = {LK/P/21709},\n\tdayfiled      = {09},\n\tmonthfiled    = {April},\n\tyearFiled     = {2021},\n\tmonth         = {April},\n\tyear          = {2021},\n\tabbr          = {National Patent},\n\tbibtex_show   = {true}\n}"
+  },
+  {
+    "year": 2020,
+    "type": "Undergraduate thesis",
+    "title": "Motion Planner to Explore Unknown Rough Terrain",
+    "authors": "K. Ratnayake",
+    "venue": "University of Moratuwa",
+    "url": "/projects/content/final-year-project/Motion_Planner_To_Explore_Unknown_Rough_Terrain.pdf",
+    "linkLabel": "PDF",
+    "bibtex": "@mastersthesis{Ratnayake2020, \n    author      = {Ratnayake, Kalana},\n    title       = {Motion Planner to Explore Unknown Rough Terrain}, \n    address     = {Sri Lanka},\n    month       = {January},\n    year        = {2020},\n    school      = {University of Moratuwa, Faculty of Engineering}, \n    note        = {Unpublished Bachelors' Thesis},\n    abbr        = {Bachelors' Thesis},\n    pdf         = {Motion_Planner_To_Explore_Unknown_Rough_Terrain.pdf},\n    bibtex_show = {true}\n}"
+  }
+]
