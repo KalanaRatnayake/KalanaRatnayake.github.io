@@ -1,6 +1,6 @@
 [
   {
-    "group": "Current work",
+    "group": "Open-source robotics",
     "title": "Fabric",
     "description": "A ROS 2 behaviour planning system for coordinating capabilities through execution plans.",
     "role": "Maintainer",
@@ -9,7 +9,7 @@
     "id": "fabric"
   },
   {
-    "group": "Current work",
+    "group": "Open-source robotics",
     "title": "Capabilities2",
     "description": "A ROS 2 skill-based framework for coordinating robot capabilities and human-robot interaction.",
     "role": "Co-collaborator",
@@ -18,13 +18,166 @@
     "id": "capabilities2"
   },
   {
-    "group": "Current work",
-    "title": "Robot capabilities and platforms",
-    "description": "ROS 2 capabilities and robot stacks supporting navigation, manipulation and mobile robots.",
+    "group": "Open-source robotics",
+    "title": "Prompt Tools",
+    "description": "Tools for working with prompts in robotics.",
+    "role": "Co-collaborator",
+    "url": "https://github.com/CollaborativeRoboticsLab/prompt_tools",
+    "linkLabel": "View repository",
+    "id": "prompt-tools"
+  },
+  {
+    "group": "Open-source robotics",
+    "title": "Fabric Capabilities",
+    "description": "Capabilities for Fabric.",
     "role": "Maintainer",
-    "url": "https://collaborativeroboticslab.github.io/team/kalana_ratnayake/",
-    "linkLabel": "Explore repositories",
-    "id": "robot-capabilities"
+    "url": "https://github.com/CollaborativeRoboticsLab/fabric_capabilities",
+    "linkLabel": "View repository",
+    "id": "fabric-capabilities"
+  },
+  {
+    "group": "Open-source robotics",
+    "title": "Prompt Capabilities",
+    "description": "Capabilities for working with prompts.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/prompt_capabilities",
+    "linkLabel": "View repository",
+    "id": "prompt-capabilities"
+  },
+  {
+    "group": "Open-source robotics",
+    "title": "TurtleBot Capabilities",
+    "description": "Capabilities for TurtleBot robots.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/turtlebot_capabilities",
+    "linkLabel": "View repository",
+    "id": "turtlebot-capabilities"
+  },
+  {
+    "group": "Open-source robotics",
+    "title": "Nav2 Capabilities",
+    "description": "Capabilities for navigation with Nav2.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/nav2_capabilities",
+    "linkLabel": "View repository",
+    "id": "nav2-capabilities"
+  },
+  {
+    "group": "Open-source robotics",
+    "title": "MoveIt 2 Capabilities",
+    "description": "Capabilities for manipulation with MoveIt 2.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/moveit2_capabilities",
+    "linkLabel": "View repository",
+    "id": "moveit2-capabilities"
+  },
+  {
+    "group": "Open-source robotics",
+    "title": "First Person Perception",
+    "description": "Robot perception software.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/fp_perception",
+    "linkLabel": "View repository",
+    "id": "fp_perception"
+  },
+  {
+    "group": "Open-source robotics",
+    "title": "FP Perception Capabilities",
+    "description": "Capabilities for robot perception.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/perception_capabilities",
+    "linkLabel": "View repository",
+    "id": "perception-capabilities"
+  },
+  {
+    "group": "Open-source robotics",
+    "title": "AnyGrasp ROS",
+    "description": "AnyGrasp integration for ROS.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/anygrasp_ros",
+    "linkLabel": "View repository",
+    "id": "anygrasp-ros"
+  },
+  {
+    "group": "Open-source robotics",
+    "title": "Grasping",
+    "description": "Robot grasping software.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/grasping",
+    "linkLabel": "View repository",
+    "id": "grasping"
+  },
+  {
+    "group": "Open-source robotics",
+    "title": "AnyGrasp Grasping",
+    "description": "Robot grasping with AnyGrasp.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/anygrasp_grasping",
+    "linkLabel": "View repository",
+    "id": "anygrasp-grasping"
+  },
+  {
+    "group": "Robot platforms and stacks",
+    "title": "Grippers",
+    "description": "Software for robot grippers used in the lab.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/grippers",
+    "linkLabel": "View repository",
+    "id": "grippers"
+  },
+  {
+    "group": "Robot platforms and stacks",
+    "title": "TMR ROS2",
+    "description": "A ROS 2 stack for TMR robots.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/tmr_ros2",
+    "linkLabel": "View repository",
+    "id": "tmr-ros2"
+  },
+  {
+    "group": "Robot platforms and stacks",
+    "title": "TM2 ROS2",
+    "description": "A ROS 2 stack for TM2 robots.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/tm2_ros2",
+    "linkLabel": "View repository",
+    "id": "tm2-ros2"
+  },
+  {
+    "group": "Robot platforms and stacks",
+    "title": "OMRON AMR",
+    "description": "A stack for the Omron autonomous mobile robot.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/omron_amr",
+    "linkLabel": "View repository",
+    "id": "omron-amr"
+  },
+  {
+    "group": "Robot platforms and stacks",
+    "title": "OMRON MOMA",
+    "description": "A stack for the Omron mobile manipulator.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/omron_moma",
+    "linkLabel": "View repository",
+    "id": "omron-moma"
+  },
+  {
+    "group": "Robot platforms and stacks",
+    "title": "OMRON HANDSOLO",
+    "description": "A stack for the Omron HandSolo robot.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/omron_handsolo",
+    "linkLabel": "View repository",
+    "id": "omron-handsolo"
+  },
+  {
+    "group": "Robot platforms and stacks",
+    "title": "TurtleBot4 Docker",
+    "description": "Docker setup for TurtleBot 4.",
+    "role": "Maintainer",
+    "url": "https://github.com/CollaborativeRoboticsLab/turtlebot4-docker",
+    "linkLabel": "View repository",
+    "id": "turtlebot4-docker"
   },
   {
     "group": "Past work",
