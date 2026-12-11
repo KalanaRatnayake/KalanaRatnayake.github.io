@@ -207,8 +207,6 @@
           image.alt = "";
           image.loading = "lazy";
           card.append(image);
-        } else {
-          card.append(element("div", "project-art", "✳"));
         }
         var body = element("div", "project-body");
         if (item.role) body.append(element("p", "eyebrow", item.role));
