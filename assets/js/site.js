@@ -502,12 +502,17 @@
       if (!item.id || ids.has(item.id) || !item.year || (item.institution != null && typeof item.institution !== "string")) {
         throw new Error("Experience entries require a unique id and year, and an institution must be text if provided");
       }
+      if (item.still_working != null && typeof item.still_working !== "boolean") {
+        throw new Error("Experience still_working must be a boolean if provided");
+      }
       ids.add(item.id);
     });
-    groups(items, "year").forEach(function (yearItems, year) {
+    [true, false].forEach(function (current) {
+      var sectionItems = items.filter(function (item) { return (item.still_working === true) === current; });
+      if (!sectionItems.length) return;
       var section = element("section", "list-section");
-      section.append(element("h2", "list-heading", String(year)));
-      groups(yearItems, "institution").forEach(function (institutionItems, institution) {
+      section.append(element("h2", "list-heading", current ? "Current" : "Past"));
+      groups(sectionItems, "institution").forEach(function (institutionItems, institution) {
         var institutionSection = element("section", "institution-section");
         if (institution && institution.trim()) institutionSection.append(element("h3", "institution-heading", institution));
         institutionItems.forEach(function (item) {

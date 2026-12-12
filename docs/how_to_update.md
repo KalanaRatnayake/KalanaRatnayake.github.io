@@ -163,9 +163,10 @@ handling applies to project dialogs, not all Markdown on the site.
 ### Experience and teaching
 
 Edit `data/experience.yaml`. Each entry needs a unique `id` and `year`; the existing
-content and tests also expect a `title` and `summary`. Entries are grouped by
-year and institution in first-listed order. `institution`, `period`, `image`
-and `description` can be omitted or null. A nonempty description enables the
+content and tests also expect a `title` and `summary`. Set `still_working` to
+`true` for Current or `false` for Past; omitted or null values default to Past.
+Within each section, entries are grouped by institution in first-listed order.
+`institution`, `period`, `image` and `description` can be omitted or null. A nonempty description enables the
 expandable details panel; its Markdown is rendered without automatically
 inserted section headings.
 
@@ -174,6 +175,7 @@ inserted section headings.
   year: 2026
   institution: Example University
   title: Research Engineer
+  still_working: false
   period: Jan 2026 - Dec 2026
   summary: A short description of the role.
   description: |

@@ -146,6 +146,7 @@ class StaticSiteTests(unittest.TestCase):
                 ids.add(entry["id"])
                 self.assertTrue(entry["year"])
                 self.assertTrue(entry.get("institution") is None or isinstance(entry["institution"], str))
+                self.assertTrue(entry.get("still_working") is None or isinstance(entry["still_working"], bool))
                 if entry.get("image"):
                     self.assert_local_url_exists(source, entry["image"])
                 self.assertIn("summary", entry)
