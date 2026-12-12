@@ -2,6 +2,7 @@
   year: 2026
   institution: University of Canberra
   title: Senior Technical Officer
+  still_working: false
   period: Feb - May 2026
   summary: Supported teaching Algorithmic Robotics course using TurtleBot4 robots and Mars surface digital twin.
   description: |
@@ -20,6 +21,7 @@
   year: 2025
   institution: University of Canberra
   title: Senior Technical Officer
+  still_working: false
   period: Sep 2025 - Oct 2025
   summary: Supported teaching Industrial Robotics and Systems using a warehouse automation digital twin.
   description: |
@@ -41,6 +43,7 @@
   year: 2025
   institution: University of Canberra
   title: Casual Academic
+  still_working: true
   period: From March 2025 - Present
   summary: Engaged in tutoring and academic support activities.
   description: |
@@ -57,6 +60,7 @@
   year: 2024
   institution: University of Canberra
   title: Doctoral Student on Agentic Robotics
+  still_working: true
   period: From March 2024 - Present
   summary: Pursuing doctoral research in Agentic Robotics.
   description: |
@@ -75,6 +79,7 @@
 
 - id: research-engineer-2022
   year: 2022
+  still_working: false
   institution: University of Moratuwa
   title: Research Engineer
   period: From Jan 2022 - March 2024
@@ -87,6 +92,7 @@
 - id: software-engineer-fabvis
   year: 2021
   institution: University of Moratuwa
+  still_working: false
   title: Software Engineer, FabVis
   period: From Feb 2021 - Dec 2021
   summary: Designed and implemented a client system for fabric defect detection and a server system for model training.
@@ -98,6 +104,7 @@
 - id: cs4352-robotics-and-automation
   year: 2020
   institution: University of Moratuwa
+  still_working: false
   title: Visiting Instructor, CS4352 – Robotics and Automation
   period: Jul 2020 - Dec 2020
   summary: Tutorial sessions for the University of Moratuwa robotics module.
@@ -111,6 +118,7 @@
 - id: research-assistant-fabvis
   year: 2020
   institution: University of Moratuwa
+  still_working: false
   title: Research Assistant, FabVis
   period: Feb 2020 - Jan 2021
   summary: Designed and implemented the prototype client facing control interface and the process pipeline.
@@ -121,6 +129,7 @@
 - id: acm-ros-introduction
   year: 2020
   institution: University of Moratuwa
+  still_working: false
   title: Workshop on ROS Introduction
   period: Oct 2020 - Nov 2020
   summary: An online workshop series introducing ROS concepts and hands-on examples.
@@ -139,6 +148,7 @@
 - id: research-intern
   year: 2018
   institution: University of Moratuwa
+  still_working: false
   title: Research Intern
   period: Jul 2018 - Dec 2018
   summary: Developed a physical design and a mathematical model for a prototype quadruped robot using virtual model control.
