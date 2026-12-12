@@ -1,46 +1,105 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Kalana Ratnayake's research in robotics, planning and human-robot interaction.">
   <title>Kalana Ratnayake | Robotics Research</title>
-  <link rel="stylesheet" href="/assets/css/site.css?v=blog-news">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/site.css?v=research-engineering">
   <script defer src="/assets/js/layout.js?v=blog-news"></script>
-  <script defer src="/assets/js/site.js"></script>
+  <script defer src="/assets/js/vendor/js-yaml.min.js"></script>
+  <script defer src="/assets/js/site.js?v=yaml-data"></script>
 </head>
+
 <body data-page="home" data-section="home">
-  <div data-layout="header"><nav class="wrap layout-fallback" aria-label="Fallback navigation"><a href="/">Home</a></nav></div>
+  <div data-layout="header">
+    <nav class="wrap layout-fallback" aria-label="Fallback navigation"><a href="/">Home</a></nav>
+  </div>
   <main class="wrap">
     <section class="hero">
       <div class="hero-copy reveal">
         <p class="eyebrow"><span class="live-dot"></span> Robotics research &amp; human interaction</p>
         <h1>Kalana<br><span>Ratnayake</span></h1>
-        <p class="hero-subtitle">PhD candidate at the University of Canberra, exploring intelligent behaviour for collaborative robots.</p>
-        <div class="actions"><a class="button" href="/projects/">Explore my research <span aria-hidden="true">↗</span></a><a class="button outline" href="#contact">Get in touch</a></div>
+        <p class="hero-subtitle">PhD candidate at the University of Canberra, exploring intelligent behaviour for
+          collaborative robots.</p>
+        <div class="actions"><a class="button" href="/projects/">Explore my research <span
+              aria-hidden="true">↗</span></a><a class="button outline" href="/bio/">More about me</a><a
+            class="button outline" href="#contact">Get in touch</a></div>
       </div>
       <div class="hero-visual reveal">
-        <svg class="orbit" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="180"></circle><circle cx="200" cy="200" r="140"></circle><path d="M20 200h360M200 20v360"></path><circle class="orbit-dot" cx="73" cy="73" r="5"></circle><circle class="orbit-dot" cx="326" cy="328" r="5"></circle></svg>
-        <img src="/assets/img/profile.jpg" alt="Kalana Ratnayake with a robot">
+        <svg class="orbit" viewBox="0 0 400 400" aria-hidden="true">
+          <circle cx="200" cy="200" r="180"></circle>
+          <circle cx="200" cy="200" r="140"></circle>
+          <path d="M20 200h360M200 20v360"></path>
+          <circle class="orbit-dot" cx="73" cy="73" r="5"></circle>
+          <circle class="orbit-dot" cx="326" cy="328" r="5"></circle>
+        </svg>
+        <img src="/profile/profile.jpg" alt="Kalana Ratnayake with a robot">
         <div class="visual-caption"><span class="caption-dot"></span> RESEARCH IN MOTION <span>01 / 03</span></div>
       </div>
     </section>
     <section class="about section" id="about">
-      <div class="section-label"><span>01 / ABOUT</span><h2>Curiosity meets<br>real-world robotics<span class="accent">.</span></h2></div>
-      <div><div id="biography" class="body-copy" aria-live="polite"><p>Researching robotic planning, navigation and human-robot interaction at the University of Canberra.</p></div><div id="interests" class="tags"></div></div>
-    </section>
-    <section class="section explore">
-      <div class="section-intro"><div><p class="eyebrow">02 / EXPLORE</p><h2>A closer look at my work<span class="accent">.</span></h2></div><p>From research ideas to practical systems and shared knowledge.</p></div>
-      <div class="explore-grid">
-        <a class="feature-card" href="/projects/"><span class="feature-icon" aria-hidden="true">◎</span><span class="eyebrow">01 / RESEARCH</span><h3>Research and Engineering work</h3><p>Agentic robotics and human-robot interaction.</p><span class="feature-link">Explore research ↗</span></a>
-        <a class="feature-card" href="/publications/"><span class="feature-icon" aria-hidden="true">▤</span><span class="eyebrow">02 / PUBLICATIONS</span><h3>Publications</h3><p>Papers, theses and patents from my research.</p><span class="feature-link">View publications ↗</span></a>
-        <a class="feature-card" href="/working/"><span class="feature-icon" aria-hidden="true">◇</span><span class="eyebrow">03 / WORKING</span><h3>Work and Experience</h3><p>Robotics Teaching and educational initiatives.</p><span class="feature-link">View work ↗</span></a>
+      <div class="section-label"><span>01 / ABOUT</span>
+        <h2>Curiosity meets<br>real-world robotics<span class="accent">.</span></h2>
+      </div>
+      <div>
+        <div id="biography" class="body-copy" aria-live="polite">
+          <p>Researching robotic planning, navigation and human-robot interaction at the University of Canberra.</p>
+        </div>
+        <div id="interests" class="tags"></div>
       </div>
     </section>
-    <section class="contact section" id="contact"><div><p class="eyebrow">03 / CONNECT</p><h2>Let's connect<span class="accent">.</span></h2><p>Interested in robotics research or collaboration?</p></div><div class="contact-links"><a href="mailto:Kalana.RatnayakeMudiyanselage@canberra.edu.au">Email ↗</a><a href="https://scholar.google.com/citations?user=Ujk7jMsAAAAJ">Google Scholar ↗</a><a href="https://orcid.org/0009-0000-2671-8123">ORCID ↗</a><a href="https://github.com/KalanaRatnayake">GitHub ↗</a><a href="https://www.linkedin.com/in/kalana-ratnayake/">LinkedIn ↗</a></div></section>
+    <section class="section explore">
+      <div class="section-intro">
+        <div>
+          <p class="eyebrow">02 / EXPLORE</p>
+          <h2>A closer look at my work<span class="accent">.</span></h2>
+        </div>
+        <p>From research ideas to practical systems and shared knowledge.</p>
+      </div>
+      <div class="explore-grid">
+        <a class="feature-card" href="/projects/"><span class="feature-icon" aria-hidden="true">◎</span><span
+            class="eyebrow">01 / RESEARCH</span>
+          <h3>Research</h3>
+          <p>Agentic robotics and human-robot interaction.</p><span class="feature-link">Explore research ↗</span>
+        </a>
+        <a class="feature-card" href="/engineering/"><span class="feature-icon" aria-hidden="true">⌘</span><span
+            class="eyebrow">ENGINEERING</span>
+          <h3>Engineering</h3>
+          <p>Open-source robotics software and platforms.</p><span class="feature-link">Explore engineering ↗</span>
+        </a>
+        <a class="feature-card" href="/publications/"><span class="feature-icon" aria-hidden="true">▤</span><span
+            class="eyebrow">02 / PUBLICATIONS</span>
+          <h3>Publications</h3>
+          <p>Papers, theses and patents from my research.</p><span class="feature-link">View publications ↗</span>
+        </a>
+        <a class="feature-card" href="/experience/"><span class="feature-icon" aria-hidden="true">◇</span><span
+            class="eyebrow">03 / EXPERIENCE</span>
+          <h3>Work and Experience</h3>
+          <p>Robotics Teaching and educational initiatives.</p><span class="feature-link">View work ↗</span>
+        </a>
+      </div>
+    </section>
+    <section class="contact section" id="contact">
+      <div>
+        <p class="eyebrow">03 / CONNECT</p>
+        <h2>Let's connect<span class="accent">.</span></h2>
+        <p>Interested in robotics research or collaboration?</p>
+      </div>
+      <div class="contact-links"><a href="mailto:Kalana.RatnayakeMudiyanselage@canberra.edu.au">Email ↗</a><a
+          href="https://scholar.google.com/citations?user=Ujk7jMsAAAAJ">Google Scholar ↗</a><a
+          href="https://orcid.org/0009-0000-2671-8123">ORCID ↗</a><a href="https://github.com/KalanaRatnayake">GitHub
+          ↗</a><a href="https://www.linkedin.com/in/kalana-ratnayake/">LinkedIn ↗</a></div>
+    </section>
     <p id="data-error" class="data-error" role="alert" hidden></p>
-    <noscript><p>Enable JavaScript to see the full biography. <a href="https://collaborativeroboticslab.github.io/team/kalana_ratnayake/">Read my lab profile</a>.</p></noscript>
+    <noscript>
+      <p>Enable JavaScript to see the full biography. <a
+          href="https://collaborativeroboticslab.github.io/team/kalana_ratnayake/">Read my lab profile</a>.</p>
+    </noscript>
   </main>
   <div data-layout="footer"></div>
 </body>
+
 </html>

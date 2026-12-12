@@ -1,0 +1,13 @@
+biography:
+- I am a PhD candidate in the Faculty of Science and Technology at the University of Canberra and a member of the Collaborative
+  Robotics Lab. My research focuses on LLM-based generative behaviour planning for social robots.
+- My interests include robotic navigation and manipulation, human-robot interaction and robotic planning. I work with ROS
+  1 and ROS 2 in C++ and Python, navigation and MoveIt stacks, and low-level robot control.
+- Previously, I worked at the University of Moratuwa's Intellisense Lab on an unmanned ground vehicle, contributing to its
+  firmware, navigation and exploration systems. I completed my Master's in 2021 on multi-robot exploration using volumetric
+  data, and my BSc (Hons) in Computer Science and Engineering in 2020.
+interests:
+- Robot planning
+- Human-robot interaction
+- Navigation and manipulation
+- LLMs for robotics

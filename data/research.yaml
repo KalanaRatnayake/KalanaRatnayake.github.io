@@ -1,0 +1,186 @@
+- group: Current research
+  id: gpsfsm-2026
+  title: Generative Behaviour Planning with GPSFSM
+  summary: A ROS 2 framework combining large language models and finite state machines to generate and execute robot behaviour plans.
+  repository: https://github.com/CollaborativeRoboticsLab/gpsfsm-2026
+  subtitle: Collaborative Robotics Laboratory, University of Canberra | IROS 2026
+  description: |
+    GPSFSM combines generative planning with interpretable finite state machines for long-horizon robotic tasks. Fabric parses and validates plans, Capabilities2 executes robot skills with events and runtime parameters, and PromptTools connects ROS 2 to local or cloud language models.
+
+    In simulated navigation experiments, GPSFSM achieved higher plan-generation success rates than BTGenBot, particularly in zero-shot settings, with comparable or lower planning latency. The system was also demonstrated on a physical TurtleBot 4. Smaller local models remain challenged by complex capability context.
+
+    [Paper](/publications/#gpsfsm-2026) | [Project page](https://collaborativeroboticslab.github.io/gpsfsm-2026/) | [Evaluation and code](https://github.com/CollaborativeRoboticsLab/gpsfsm-2026)
+
+- group: Past work
+  title: Xavier
+  summary: Multi-robot 3D area exploration and an unmanned ground vehicle for unstructured environments.
+  image: /projects/content/xavier/Xavier_1.png
+  id: xavier
+  subtitle: Multi-robot 3D Area Exploration
+  description: |
+    ![high level design of the system](/projects/content/xavier/Xavier_1.png?responsive "Map Merging example")
+
+    **Tech Stack:** [Robot Operating System (ROS)](https://www.ros.org/), Python, C++, [Octomap Library](https://octomap.github.io/), PlatformIO
+
+    This project focuses on building a UGV suitable for spaces such as construction sites, storage yards, production floor warehouses, post-disaster environments etc. This is done as a contribution for a new startup focusing on developing robotic systems for above mentioned environments with applications in asset management and area inspection. [More details](https://uom.lk/cse/labs/IntelliSense/projects)
+
+    ## Research and contribution
+
+    IntelliSense Laboratory, University of Moratuwa | From Jan 2022
+
+    - Contributed to navigation, inventory tracking, and firmware for an unmanned ground vehicle.
+    - Developed low-level controller firmware and a ROS node for the high-level controller.
+    - Worked on a warehouse management system for locating, identifying, and tracking inventory.
+    - The project was funded by Xavier AI (Pvt) Ltd; primary author of a national patent for the navigation system.
+    - Supervised by Dr Sulochana Sooriyaarachchi and Prof Chandana Gamage.
+
+- group: Past work
+  title: Master's research
+  summary: Navigation planning for multi-robot exploration using volumetric data.
+  image: /projects/content/msc-project/multi_robot_system_robot.jpg
+  id: msc-project
+  subtitle: Navigation Planning For A Multi Robot System Exploring An Unknown Environment Supported By Volumetric Data
+  description: |
+    ![high level design of the system](/projects/content/msc-project/intended_use.jpg?responsive "High level system design")
+
+    ## Introduction
+
+    **Tech Stack:** [Robot Operating System (ROS)](https://www.ros.org/), Python, C++, PCL, [Octomap Library](https://octomap.github.io/), [Turtlebot system](https://www.turtlebot.com/)
+
+    IntelliSense Laboratory, University of Moratuwa | Mar 2020 - Dec 2021
+
+    Developed a multi-robot exploration system that merges sensor data and coordinates exploration goals. Designed a server to merge maps, identify unexplored regions, and guide robots that share sensor data and re-plan their paths. Completed as an individual project under the supervision of Dr Sulochana Sooriyaarachchi and Prof Chandana Gamage. First author of the related ICRAS 2021 paper.
+
+    The research project focuses on building a multi-robot exploration system to explore unknown environments. The system contains the following components,
+
+    1. Client System
+       1. Exploration Module
+       2. Planning Module
+       3. Control Module
+       4. Client Module
+    2. Server System
+
+    [Download PDF](/projects/content/msc-project/Navigation_Planning_For_A_Multi_Robot_System_Exploring_An_Unknown_Environment_Supported_By_Volumetric_Data.pdf)
+
+    ## Client System
+
+    This is the system that runs on the robot. This system collects data from the environment and shares them with the server system while navigating and exploring at the same time.
+
+    ![Client System](/projects/content/msc-project/multi_robot_system_robot.jpg?responsive "Client side system that controls the robot")
+
+    ### Exploration Module
+
+    The Exploration module analyses a predefined area of the voxel map of the environment by clustering it into groups. This area’s dimensions can change based on the exploration goals calculated and assigned by the server. Each cluster is evaluated to identify the occupied voxel percentage. If it is above a pre-defined threshold, it is considered an unexplored cluster. Once all the clusters are identified, the closest cluster to the robot position is selected as the exploration target. The following image contains the design of this module.
+
+    ![Exploration Module](/projects/content/msc-project/explorationModuleMulti.jpg?responsive "Exploration Module Design")
+
+    ### Planning Module
+
+    The planning module functions as the control unit of the system in addition to performing path planning. It requests the exploration goal from the exploration module and also receives the goal calculated by the server through the client module. After selecting on goal, it calculates a 2D map of the environment by down projecting the 3D voxel map of the environment. Then it uses the robot’s position, selected goal, and calculated 2D map to calculate a path. Then it issues control instructions to Control Module to move the robot. The following image explains the design of this module.
+
+    ![Planning Module](/projects/content/msc-project/planningModuleMulti.jpg?responsive "Planning Module Design")
+
+    ### Control Module
+
+    This module controls the robot as requested by the Planning Module. Supports 3 basic movements, Forward, Backward, and Rotation. In addition to that, also receives SLAM tf data and odometry data from respective ROS nodes to continuously track the position. The following image shows the design of this module.
+
+    ![Control Module](/projects/content/msc-project/controlModuleMulti.jpg?responsive "Control Module")
+
+    ### Client Module
+
+    This module communicates with the server. Once it receives a goal from the server, it calculates the area dimensions accordingly and updates other modules Following image shows the design of this module.
+
+    ![Client module receive](/projects/content/msc-project/client_receive.jpg?responsive "Client Module data receiving and sending functionality")
+    ![Client module send](/projects/content/msc-project/client_send.jpg?responsive)
+
+    ## Server System
+
+    The Server system receives data from all the robots through client modules on each robot. The server merges the maps from all the robots and analyses the derived voxel map of the environment by clustering it into groups. Each cluster is evaluated to identify the occupied voxel percentage. If it is above a pre-defined threshold, it is considered an unexplored cluster. Once all the clusters are identified, clusters are assigned to robots based on the distance between each other. From clusters assigned to a robot, the closes cluster to the robot is selected as the exploration target for that robot and gets transmitted to the robot via the control module. The following image shows the design of this system.
+
+    ![Server system](/projects/content/msc-project/server_high_level.jpg?responsive "Server System")
+
+- group: Past work
+  title: Undergraduate research
+  summary: A motion planner for exploring unknown rough terrain.
+  image: /projects/content/final-year-project/data_flow_diagram.png
+  id: final-year-project
+  repository: https://github.com/KalanaRatnayake/oens
+  subtitle: Motion Planner To Explore Unknown Rough Terrain
+  description: |
+    ![high level design of the system](/projects/content/final-year-project/data_flow_diagram.png?responsive "Navigation system design")
+
+    ## Introduction
+
+    **Tech Stack:** [Robot Operating System (ROS)](https://www.ros.org/), Python, C++, Raspberry Pi, [Octomap Library](https://octomap.github.io/), [Turtlebot system](https://www.turtlebot.com/), Gazebo
+
+    University of Moratuwa | Jul 2019 - Dec 2019
+
+    Developed and evaluated the ROS-based navigation system using Octomap and Gazebo, implementing exploration, planning, and control components. Supervised by Dr Sulochana Sooriyaarachchi and Prof Chandana Gamage.
+
+    The research project “Motion planner to explore unknown rough terrain” is focused on building a motion planner for wheeled robot systems to explore unknown terrains. The system contains 4 components,
+
+    1. Goal Identifier
+    2. Path Planner
+    3. Velocity Controller
+    4. Ground Evaluator
+
+    [Download PDF](/projects/content/final-year-project/Motion_Planner_To_Explore_Unknown_Rough_Terrain.pdf)
+
+    [Codebase](https://github.com/KalanaRatnayake/oens)
+
+    ## Goal Identifier
+
+    The Goal Identifier subsystem analyses the voxel map of the environment by clustering it into groups. Each group is evaluated to identify the occupied voxel percentage. If it is above a pre-defined threshold, it is considered an unexplored cluster. Once all the clusters are identified, the closest cluster to the robot position is selected as the exploration target. The following image contains the design of this subsystem.
+
+    ![Goal Identifier system](/projects/content/final-year-project/goal_identifier.png?responsive "Goal Identifier Subsystem")
+
+    ## Path Planner
+
+    The path planner calculates a 2D map of the environment by down projecting the 3D voxel map of the environment. Then it uses the robot’s position, goal position calculated by the Goal Identifier subsystem, and calculated 2D map to calculate a path. The following image explains the design of this subsystem.
+
+    ![Path Planner system](/projects/content/final-year-project/path_planner.png?responsive "Path Planner Subsystem")
+
+    ## Velocity Controller
+
+    This sub-system controls the robot as requested by the Path Planner Sub system. Supports 3 basic movements, Forward, Backward, and Rotation. The following image shows the design of this sub-system.
+
+    ![Velocity Controller system](/projects/content/final-year-project/velocity_controller.png?responsive "Goal Identifier Subsystem")
+
+    ## Ground Evaluator
+
+    This subsystem uses camera images to identify water puddles in the ground. Was not integrated into the final system.
+
+- group: Past work
+  title: FabVis
+  summary: A machine-vision-based fabric quality inspection system.
+  image: /projects/content/fabvis/FabVis2_0.png
+  id: fabvis
+  subtitle: Machine Vision based Fabric Quality Inspection System
+  description: |
+    ![high level design of the system](/projects/content/fabvis/FabVis2_0.png?responsive "Comparison between our system and existing system")
+
+    **Tech Stack:** Python, Tkinter, [Darknet](https://github.com/AlexeyAB/darknet), [QT](https://www.qt.io/), [SpinnakerSDK](https://www.flir.eu/products/spinnaker-sdk/)
+
+    This project is to develop an automated fabric quality inspection machine using computer vision and machine learning. A prototype is being implemented using an array of industrial inspection cameras that are interfaced for parallel acquisition of images, image processing software on parallel processors, image classification using a state-of-the-art classifier, and web-based control, monitoring, and reporting. [More details](https://uom.lk/cse/labs/IntelliSense/projects)
+
+    ## Research and contribution
+
+    IntelliSense Laboratory, University of Moratuwa | Feb 2020 - Dec 2021
+
+    - Contributed to a machine vision system for detecting, locating, and classifying fabric defects.
+    - Worked on the prototype pipeline, camera management, and control software.
+    - Designed a client system for defect detection and a server system for model training.
+    - The project was funded by the World Bank's Accelerating Higher Education Expansion and Development Operation Research Innovation and Commercialization Grant.
+    - Co-authored national patents and a PCT application; supervised by Dr Sulochana Sooriyaarachchi and Prof Chandana Gamage.
+
+- group: Past work
+  title: PanViewer
+  id: panviewer
+  summary: A real-time panoramic viewer using three camera streams.
+  subtitle: University of Moratuwa | Jun 2017 - Dec 2017
+  description: |
+    Built a panoramic viewer that stitched three consumer camera streams in real time.
+
+    Supervised by Dr Sulochana Sooriyaarachchi and Prof Chandana Gamage.
+
+    **Technologies:** Python, C++, OpenCV, CUDA, Visual C++.

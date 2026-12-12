@@ -1,0 +1,67 @@
+- id: research-engineer-2022
+  year: 2022
+  institution: University of Moratuwa
+  title: Research Engineer
+  period: From Jan 2022 - Feb 2023
+  summary: Developed low-level firmware and high-level control software for an unmanned ground vehicle.
+  description: |
+    Worked as a Research Engineer at IntelliSense Lab, University of Moratuwa, focusing on the development of low-level firmware and high-level control software for an unmanned ground vehicle. 
+    Project details can be found in the [Xavier project](/projects/#xavier) section.
+
+- id: software-engineer-fabvis
+  year: 2021
+  institution: University of Moratuwa
+  title: Software Engineer, FabVis
+  period: From Feb 2021 - Jan 2022
+  summary: Designed and implemented a client system for fabric defect detection and a server system for model training.
+  description: |
+    Worked as a Software Engineer at IntelliSense Lab, University of Moratuwa, focusing on the development of the client system for fabric defect detection and the server system for model training.
+    [FabVis project details](/projects/#fabvis)
+
+- id: cs4352-robotics-and-automation
+  year: 2021
+  institution: University of Moratuwa
+  title: CS4352 – Robotics and Automation
+  period: Aug 2020 - Feb 2021
+  summary: Tutorial sessions for the University of Moratuwa robotics module.
+  image: /experience/content/cs4352-robotics-and-automation/cover.png
+  description: |
+    Conducted Tutorial sessions for the module CS4352 - Robotics and Automation as the assigned Visiting Instructor.
+    This module is offered during the 8th semester of the Computer Science and Engineering degree offered by the Department
+    of Computer Science and Engineering of the University of Moratuwa. [Practical examples repository](https://github.com/IntellisenseLab/CS4352-Practicals)
+
+- id: research-assistant-fabvis
+  year: 2020
+  institution: University of Moratuwa
+  title: Research Assistant, FabVis
+  period: Feb 2020 - Jan 2021
+  summary: Designed and implemented the prototype client facing control interface and the process pipeline.
+  description: |
+    Worked as a Research Assistant at IntelliSense Lab, University of Moratuwa, focusing on the development of the prototype system for FabVis.
+    [FabVis project details](/projects/#fabvis)
+
+- id: acm-ros-introduction
+  year: 2020
+  institution: University of Moratuwa
+  title: ROS Introduction
+  period: Oct 2020 - Nov 2020
+  summary: An online workshop series introducing ROS concepts and hands-on examples.
+  image: /experience/content/acm-ros-introduction/cover.png
+  description: |
+    This online workshop series was conducted on behalf of the ACM Student Chapter of the University of Moratuwa.
+    It introduces ROS basic concepts to students and gives them hands-on experience using ROS through GitHub-based examples.
+
+    - Workshop materials: [Repository](https://github.com/IntellisenseLab/ROS-Introduction) | [Video playlist](https://www.youtube.com/watch?v=GO0jsZix18k&list=PLfOXX2viEAvHrDi8QMmOrAGCTWxzGnrt2)
+    - Robotics And ROS: [PDF](/experience/content/acm-ros-introduction/Session_1.pdf) | [Video](https://www.youtube.com/watch?v=GO0jsZix18k&list=PLfOXX2viEAvHrDi8QMmOrAGCTWxzGnrt2&index=1)
+    - Communication infrastructure in ROS1 (Part 01): [PDF](/experience/content/acm-ros-introduction/Session_2.pdf) | [Video](https://www.youtube.com/watch?v=GfUcsottFmU&list=PLfOXX2viEAvHrDi8QMmOrAGCTWxzGnrt2&index=2)
+    - Communication infrastructure in ROS1 (Part 02): [PDF](/experience/content/acm-ros-introduction/Session_3.pdf) | [Video](https://www.youtube.com/watch?v=ykdC1bTN8NA&list=PLfOXX2viEAvHrDi8QMmOrAGCTWxzGnrt2&index=3)
+    - Robot specific infrastructure of ROS1: [PDF](/experience/content/acm-ros-introduction/Session_4.pdf) | [Video](https://www.youtube.com/watch?v=IK_QbCxff0o&list=PLfOXX2viEAvHrDi8QMmOrAGCTWxzGnrt2&index=4)
+    - Development tools available in ROS1: [PDF](/experience/content/acm-ros-introduction/Session_5.pdf) | [Video](https://www.youtube.com/watch?v=XOZy1K1ghbc&list=PLfOXX2viEAvHrDi8QMmOrAGCTWxzGnrt2&index=5)
+
+- id: research-intern
+  year: 2018
+  institution: University of Moratuwa
+  title: Research Intern
+  period: Jul 2018 - Dec 2018
+  summary: Developed a physical design and a mathematical model for a prototype quadruped robot using virtual model control.
+  description:

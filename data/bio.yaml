@@ -1,0 +1,64 @@
+education:
+  - title: PhD candidate
+    organization: University of Canberra
+    details:
+      - Research in LLM-based generative behaviour planning for social robots.
+  - title: MSc in Computer Science by Research
+    organization: University of Moratuwa, Sri Lanka
+    period: Feb 2020 - Dec 2021
+    details:
+      - Navigation planning for a multi-robot system exploring an unknown environment supported by volumetric data.
+  - title: BSc Engineering Honours in Computer Science and Engineering
+    organization: University of Moratuwa, Sri Lanka
+    period: Nov 2015 - Jan 2020
+    details:
+      - Specialized in Integrated Computer Engineering.
+      - Second Class Upper Division; GPA 3.65/4.2; Dean's List in semesters 3, 6, and 8.
+      - "Final-year project: Motion Planner to Explore Unknown Rough Terrain."
+skills:
+  - title: Programming
+    details: [Python, C++, Verilog]
+  - title: Robotics and software
+    details:
+      [
+        ROS,
+        PlatformIO,
+        Mbed OS,
+        MATLAB,
+        Simulink,
+        SolidWorks,
+        Xilinx ISE,
+        GitHub,
+        Arduino,
+        Raspberry Pi,
+      ]
+  - title: Libraries
+    details: [Octomap, PCL, OpenCV, Darknet, Tkinter, Spinnaker SDK, CUDA]
+  - title: Languages
+    details: [Sinhala (mother tongue), English]
+  - title: IELTS Academic
+    details:
+      [Overall 8.0, Reading 9.0, Listening 9.0, Speaking 7.0, Writing 6.5]
+awards:
+  - title: Excellent Oral Presentation of the Session
+    organization: 5th International Conference on Robotics and Automation Sciences
+    period: "2021"
+    details:
+      - Awarded for the paper OENS - An Octomap Based Exploration and Navigation System.
+leadership:
+  - title: Chairperson, CS&ES AGM and Get-together
+    organization: University of Moratuwa
+    period: "2019"
+    details:
+      - Organized the Computer Science and Engineering Society annual general meeting.
+  - title: Organiser, RoboGames
+    organization: IESL Student Chapter
+    period: "2017"
+    details:
+      - Organized a robotics competition for school students and university undergraduates.
+contact:
+  details:
+    - "Address: Unit 307, 1 Watkin Street, Bruce ACT 2617, Australia."
+    - "Phone: +61 494 109 952"
+    - "Email: Kalana.RatnayakeMudiyanselage@canberra.edu.au"
+    - "Skype: live:.cid.caf50d3e6ce2f3ee."

@@ -21,12 +21,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Install test dependencies
+        run: python3 -m pip install -r requirements-dev.txt
       - name: Check static content
         run: python3 -m unittest discover -s tests
       - name: Prepare static site
         run: |
           mkdir _site
-          cp -R index.html 404.html robots.txt sitemap.xml feed.xml .nojekyll assets components data projects publications working blog _site/
+          cp -R index.html 404.html robots.txt sitemap.xml feed.xml .nojekyll assets components data profile bio projects engineering publications experience blog _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

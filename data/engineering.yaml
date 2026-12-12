@@ -1,0 +1,358 @@
+- group: Open-source robotics
+  title: Fabric
+  summary: A ROS 2 behaviour planning system for coordinating capabilities through execution plans.
+  role: Maintainer
+  url: https://github.com/CollaborativeRoboticsLab/fabric
+  linkLabel: View repository
+  id: fabric
+
+- group: Open-source robotics
+  title: Capabilities2
+  summary: A ROS 2 skill-based framework for coordinating robot capabilities and human-robot interaction.
+  role: Co-collaborator
+  url: https://github.com/CollaborativeRoboticsLab/capabilities2
+  linkLabel: View repository
+  id: capabilities2
+
+- group: Open-source robotics
+  title: Prompt Tools
+  summary: Tools for working with prompts in robotics.
+  role: Co-collaborator
+  url: https://github.com/CollaborativeRoboticsLab/prompt_tools
+  linkLabel: View repository
+  id: prompt-tools
+
+- group: Open-source robotics
+  title: Fabric Capabilities
+  summary: Capabilities for Fabric.
+  role: Maintainer
+  url: https://github.com/CollaborativeRoboticsLab/fabric_capabilities
+  linkLabel: View repository
+  id: fabric-capabilities
+
+- group: Open-source robotics
+  title: Prompt Capabilities
+  summary: Capabilities for working with prompts.
+  role: Maintainer
+  url: https://github.com/CollaborativeRoboticsLab/prompt_capabilities
+  linkLabel: View repository
+  id: prompt-capabilities
+
+- group: Open-source robotics
+  title: TurtleBot Capabilities
+  summary: Capabilities for TurtleBot robots.
+  role: Maintainer
+  url: https://github.com/CollaborativeRoboticsLab/turtlebot_capabilities
+  linkLabel: View repository
+  id: turtlebot-capabilities
+
+- group: Open-source robotics
+  title: Nav2 Capabilities
+  summary: Capabilities for navigation with Nav2.
+  role: Maintainer
+  url: https://github.com/CollaborativeRoboticsLab/nav2_capabilities
+  linkLabel: View repository
+  id: nav2-capabilities
+
+- group: Open-source robotics
+  title: First Person Perception
+  summary: First-person perception software for robots.
+  role: Maintainer
+  url: https://github.com/CollaborativeRoboticsLab/fp_perception
+  linkLabel: View repository
+  id: fp_perception
+
+- group: Open-source robotics
+  title: AnyGrasp ROS
+  summary: AnyGrasp integration for ROS.
+  role: Maintainer
+  url: https://github.com/CollaborativeRoboticsLab/anygrasp_ros
+  linkLabel: View repository
+  id: anygrasp-ros
+
+- group: Open-source robotics
+  title: Grasping
+  summary: Robot grasping software.
+  role: Maintainer
+  url: https://github.com/CollaborativeRoboticsLab/grasping
+  linkLabel: View repository
+  id: grasping
+
+- group: Open-source robotics
+  title: AnyGrasp Grasping
+  summary: Robot grasping with AnyGrasp.
+  role: Maintainer
+  url: https://github.com/CollaborativeRoboticsLab/anygrasp_grasping
+  linkLabel: View repository
+  id: anygrasp-grasping
+
+- group: Robot platforms and stacks
+  title: Grippers
+  summary: Software for robot grippers used in the lab.
+  role: Maintainer
+  url: https://github.com/CollaborativeRoboticsLab/grippers
+  linkLabel: View repository
+  id: grippers
+
+- group: Robot platforms and stacks
+  title: TMR ROS2
+  summary: A ROS 2 stack for TMR robots.
+  role: Maintainer
+  url: https://github.com/CollaborativeRoboticsLab/tmr_ros2
+  linkLabel: View repository
+  id: tmr-ros2
+
+- group: Robot platforms and stacks
+  title: TM2 ROS2
+  summary: A ROS 2 stack for TM2 robots.
+  role: Maintainer
+  url: https://github.com/CollaborativeRoboticsLab/tm2_ros2
+  linkLabel: View repository
+  id: tm2-ros2
+
+- group: Robot platforms and stacks
+  title: OMRON AMR
+  summary: A stack for the Omron autonomous mobile robot.
+  role: Maintainer
+  url: https://github.com/CollaborativeRoboticsLab/omron_amr
+  linkLabel: View repository
+  id: omron-amr
+
+- group: Robot platforms and stacks
+  title: OMRON MOMA
+  summary: A stack for the Omron mobile manipulator.
+  role: Maintainer
+  url: https://github.com/CollaborativeRoboticsLab/omron_moma
+  linkLabel: View repository
+  id: omron-moma
+
+- group: Robot platforms and stacks
+  title: OMRON HANDSOLO
+  summary: A stack for the Omron HandSolo robot.
+  role: Maintainer
+  url: https://github.com/CollaborativeRoboticsLab/omron_handsolo
+  linkLabel: View repository
+  id: omron-handsolo
+
+- group: Robot platforms and stacks
+  title: TurtleBot4 Docker
+  summary: Docker setup for TurtleBot 4.
+  role: Maintainer
+  url: https://github.com/CollaborativeRoboticsLab/turtlebot4-docker
+  linkLabel: View repository
+  id: turtlebot4-docker
+
+- group: Robot platforms and stacks
+  title: Jetson Docker
+  summary: Docker setup for NVIDIA Jetson.
+  url: https://github.com/KalanaRatnayake/jetson-docker
+  linkLabel: View repository
+  id: jetson-docker
+
+- group: Robot platforms and stacks
+  title: Jetson Nano ROS 2
+  summary: ROS 2 setup for Jetson Nano.
+  url: https://github.com/CollaborativeRoboticsLab/JetsonNano-ROS2
+  linkLabel: View repository
+  id: jetsonnano-ros2
+
+- group: Open-source robotics
+  title: TMR ROS 2 Grasping Capabilities
+  summary: Grasping capabilities for TMR robots.
+  url: https://github.com/CollaborativeRoboticsLab/tmr_ros2_grasping_capabilities
+  linkLabel: View repository
+  id: tmr-ros2-grasping-capabilities
+
+- group: Open-source robotics
+  title: Mobile Manipulator Capabilities
+  summary: Capabilities for mobile manipulation.
+  url: https://github.com/CollaborativeRoboticsLab/mobile_manipulator_capabilities
+  linkLabel: View repository
+  id: mobile-manipulator-capabilities
+
+- group: Open-source robotics
+  title: First Person Perception Capabilities
+  summary: Capabilities for first-person perception.
+  url: https://github.com/CollaborativeRoboticsLab/fp_perception_capabilities
+  linkLabel: View repository
+  id: fp-perception-capabilities
+
+- group: Robot platforms and stacks
+  title: TurtleBot4 Simulations
+  summary: Simulation setup for TurtleBot 4.
+  url: https://github.com/CollaborativeRoboticsLab/turtlebot4_simulations
+  linkLabel: View repository
+  id: turtlebot4-simulations
+
+- group: Open-source robotics
+  title: Fabric Generator Prompt Tools
+  summary: Prompt tools for generating Fabric plans.
+  url: https://github.com/CollaborativeRoboticsLab/fabric_generator_prompttools
+  linkLabel: View repository
+  id: fabric-generator-prompttools
+
+- group: Open-source robotics
+  title: YOLO ROS
+  summary: YOLO integration for ROS.
+  url: https://github.com/CollaborativeRoboticsLab/yolo_ros
+  linkLabel: View repository
+  id: yolo-ros
+
+- group: Open-source robotics
+  title: TM2 Capabilities
+  summary: Capabilities for TM2 robots.
+  private: true
+  url: https://github.com/CollaborativeRoboticsLab/tm2_capabilities
+  linkLabel: View repository
+  id: tm2-capabilities
+
+- group: Open-source robotics
+  title: Grasping TMS
+  summary: Grasping software for TMS robots.
+  private: true
+  url: https://github.com/CollaborativeRoboticsLab/grasping_tms
+  linkLabel: View repository
+  id: grasping-tms
+
+- group: Open-source robotics
+  title: AnyGrasp Capabilities
+  summary: Capabilities for AnyGrasp.
+  private: true
+  url: https://github.com/CollaborativeRoboticsLab/anygrasp_capabilities
+  linkLabel: View repository
+  id: anygrasp-capabilities
+
+- group: Open-source robotics
+  title: Grasping AnyGrasp
+  summary: Grasping software using AnyGrasp.
+  url: https://github.com/CollaborativeRoboticsLab/grasping_anygrasp
+  linkLabel: View repository
+  id: grasping-anygrasp
+
+- group: Open-source robotics
+  title: YOLO Capabilities
+  summary: Capabilities for YOLO-based perception.
+  private: true
+  url: https://github.com/CollaborativeRoboticsLab/yolo_capabilities
+  linkLabel: View repository
+  id: yolo-capabilities
+
+- group: Open-source robotics
+  title: Grasping UR
+  summary: Grasping software for UR robots.
+  private: true
+  url: https://github.com/CollaborativeRoboticsLab/grasping_ur
+  linkLabel: View repository
+  id: grasping-ur
+
+- group: Robot platforms and stacks
+  title: TurtleBot3 Docker
+  summary: Docker setup for TurtleBot 3.
+  url: https://github.com/CollaborativeRoboticsLab/turtlebot3-docker
+  linkLabel: View repository
+  id: turtlebot3-docker
+
+- group: Open-source robotics
+  title: PyTorch Vendor
+  summary: PyTorch vendor package.
+  url: https://github.com/CollaborativeRoboticsLab/pytorch_vendor
+  linkLabel: View repository
+  id: pytorch-vendor
+
+- group: Open-source robotics
+  title: Gripper Capabilities
+  summary: Capabilities for robot grippers.
+  url: https://github.com/CollaborativeRoboticsLab/gripper_capabilities
+  linkLabel: View repository
+  id: gripper-capabilities
+
+- group: Open-source robotics
+  title: OMRON AMR Capabilities
+  summary: Capabilities for OMRON AMR robots.
+  url: https://github.com/CollaborativeRoboticsLab/omron_amr_capabilities
+  linkLabel: View repository
+  id: omron-amr-capabilities
+
+- group: Robot platforms and stacks
+  title: ReBot DevArm
+  summary: ReBot DevArm robot software.
+  url: https://github.com/CollaborativeRoboticsLab/reBot-DevArm
+  linkLabel: View repository
+  id: rebot-devarm
+
+- group: Open-source robotics
+  title: OMRON MOMA Capabilities
+  summary: Capabilities for the OMRON mobile manipulator.
+  url: https://github.com/CollaborativeRoboticsLab/omron_moma_capabilities
+  linkLabel: View repository
+  id: omron-moma-capabilities
+
+- group: Open-source robotics
+  title: Grasping Capabilities
+  summary: Capabilities for robot grasping.
+  url: https://github.com/CollaborativeRoboticsLab/grasping_capabilities
+  linkLabel: View repository
+  id: grasping-capabilities
+
+- group: Open-source robotics
+  title: OMRON Gripper Capabilities
+  summary: Capabilities for OMRON grippers.
+  url: https://github.com/CollaborativeRoboticsLab/omron_gripper_capabilities
+  linkLabel: View repository
+  id: omron-gripper-capabilities
+
+- group: Robot platforms and stacks
+  title: OMRON MOMA Simulations
+  summary: Simulations for the OMRON mobile manipulator.
+  url: https://github.com/CollaborativeRoboticsLab/omron_moma_simulations
+  linkLabel: View repository
+  id: omron-moma-simulations
+
+- group: Open-source robotics
+  title: OnRobot Capabilities
+  summary: Capabilities for OnRobot devices.
+  url: https://github.com/CollaborativeRoboticsLab/onrobot_capabilities
+  linkLabel: View repository
+  id: onrobot-capabilities
+
+- group: Robot platforms and stacks
+  title: OnRobot Grippers
+  summary: Software for OnRobot grippers.
+  url: https://github.com/CollaborativeRoboticsLab/onrobot_grippers
+  linkLabel: View repository
+  id: onrobot-grippers
+
+- group: Open-source robotics
+  title: OMRON MOMA OnRobot Grasping
+  summary: Grasping with OMRON MOMA and OnRobot grippers.
+  url: https://github.com/CollaborativeRoboticsLab/grasping_omron_moma_onrobot
+  linkLabel: View repository
+  id: grasping-omron-moma-onrobot
+
+- group: Open-source robotics
+  title: OMRON MOMA Custom Grasping
+  summary: Grasping with OMRON MOMA and a custom gripper.
+  url: https://github.com/CollaborativeRoboticsLab/grasping_omron_moma_custom
+  linkLabel: View repository
+  id: grasping-omron-moma-custom
+
+- group: Robot platforms and stacks
+  title: OMRON AMR Simulation
+  summary: Simulation for OMRON AMR robots.
+  url: https://github.com/CollaborativeRoboticsLab/omron_amr_simulation
+  linkLabel: View repository
+  id: omron-amr-simulation
+
+- group: Robot platforms and stacks
+  title: Mobile Manipulator
+  summary: Mobile manipulator software.
+  url: https://github.com/CollaborativeRoboticsLab/mobile_manipulator
+  linkLabel: View repository
+  id: mobile-manipulator
+
+- group: Open-source robotics
+  title: Fabric Experience GUI
+  summary: A graphical interface for Fabric experiences.
+  url: https://github.com/CollaborativeRoboticsLab/fabric_experience_gui
+  linkLabel: View repository
+  id: fabric-experience-gui

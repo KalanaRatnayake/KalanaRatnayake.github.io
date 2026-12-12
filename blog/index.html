@@ -1,22 +1,34 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Blog posts and news shared by Kalana Ratnayake.">
   <title>Blogs and News | Kalana Ratnayake</title>
-  <link rel="stylesheet" href="/assets/css/site.css?v=blog-strips">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/site.css?v=card-stats">
   <script defer src="/assets/js/layout.js?v=blog-news"></script>
-  <script defer src="/assets/js/site.js?v=blog-strips"></script>
+  <script defer src="/assets/js/vendor/js-yaml.min.js"></script>
+  <script defer src="/assets/js/site.js?v=card-stats"></script>
 </head>
+
 <body data-page="blog" data-section="blog">
-  <div data-layout="header"><nav class="wrap layout-fallback" aria-label="Fallback navigation"><a href="/">Home</a></nav></div>
+  <div data-layout="header">
+    <nav class="wrap layout-fallback" aria-label="Fallback navigation"><a href="/">Home</a></nav>
+  </div>
   <main class="wrap page-main">
-    <header class="page-header"><p class="eyebrow">BLOGS AND NEWS</p><h1>Blogs and News<span class="accent">.</span></h1></header>
+    <header class="page-header">
+      <p class="eyebrow">BLOGS AND NEWS</p>
+      <h1>Blogs and News<span class="accent">.</span></h1>
+    </header>
     <div id="blog-content" aria-live="polite"></div>
     <p id="data-error" class="data-error" role="alert" hidden></p>
-    <noscript><p>Enable JavaScript to see blog and news posts.</p></noscript>
+    <noscript>
+      <p>Enable JavaScript to see blog and news posts.</p>
+    </noscript>
   </main>
   <div data-layout="footer"></div>
 </body>
+
 </html>
