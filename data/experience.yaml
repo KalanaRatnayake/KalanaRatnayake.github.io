@@ -1,34 +1,112 @@
+- id: senior-technical-officer
+  year: 2026
+  institution: University of Canberra
+  title: Senior Technical Officer
+  period: Feb - May 2026
+  summary: Supported teaching Algorithmic Robotics course using TurtleBot4 robots and Mars surface digital twin.
+  description: |
+    Worked under a casual professional contract in the Faculty of Science & Technology, supporting
+    a mars surface simulation system twined with a TurtleBot4 robot.
+
+    - Created ansible playbooks to deploy and update course content in lab computing infrastructure.
+    - Developed a docker based multi container environment enabling portability of the simulation system.
+    - Maintained the digital twin through patches, bug fixes and weekly testing.
+    - Troubleshot hardware and software integration issues in the simulation system.
+    - Supported tutorial sessions and demonstrations involving TurtleBot4 and, ROS2 navigation.
+    - Maintained technical documentation and system configurations for teaching and future unit development.
+    - Repository: https://github.com/CollaborativeRoboticsLab/algorithmic-robots-world
+
+- id: senior-technical-officer
+  year: 2025
+  institution: University of Canberra
+  title: Senior Technical Officer
+  period: Sep 2025 - Oct 2025
+  summary: Supported teaching Industrial Robotics and Systems using a warehouse automation digital twin.
+  description: |
+    Worked under a casual professional contract in the Faculty of Science & Technology, supporting
+    a Warehouse Automation simulation system.
+
+    - Created ansible playbooks to deploy and update course content in lab computing infrastructure.
+    - Developed a docker based multi container environment enabling portability of the simulation system.
+    - Maintained the digital twin through patches, bug fixes and weekly testing.
+    - Troubleshot hardware and software integration issues in the simulation system.
+    - Supported laboratory sessions and demonstrations involving PLC programming, ROS2 navigation
+      and MoveIt2 manipulation and Omron MoMa Robot.
+    - Supported the development of robotics and automation research pipelines and infrastructure
+      for prospective Higher Degree Research students.
+    - Maintained technical documentation and system configurations for teaching and future unit development.
+    - Repository: https://github.com/CollaborativeRoboticsLab/industrial-robots-and-systems-world
+
+- id: casual-academic
+  year: 2025
+  institution: University of Canberra
+  title: Casual Academic
+  period: From March 2025 - Present
+  summary: Engaged in tutoring and academic support activities.
+  description: |
+    As a Casual Academic at the University of Canberra, I support students through tutoring,
+    marking and project mentoring across the following courses:
+
+    - Foundations of Robotics: tutoring and marking
+    - Technological Innovation and Entrepreneurship: tutoring and marking
+    - Technological Innovation and Entrepreneurship PG: tutoring and marking
+    - Information & Communication Technology Project: mentoring
+    - Technology Capstone Research Project PG: mentoring
+
+- id: doctoral-student
+  year: 2024
+  institution: University of Canberra
+  title: Doctoral Student on Agentic Robotics
+  period: From March 2024 - Present
+  summary: Pursuing doctoral research in Agentic Robotics.
+  description: |
+    Currently pursuing a doctoral degree at Collaborative Robotics Lab, University of Canberra, focusing 
+    on advanced research in Agentic Robotics. Main research interests include generative
+    AI backed behaviour planning for intelligent robotic systems. Main research work involves developing 
+    algorithms and frameworks to combine robotic skills and capabilities for intelligent task execution.
+
+    Following are some of the main repositories related to the research:
+    - [Fabric](/engineering/#fabric)
+    - [Capabilities2](/engineering/#capabilities2)
+
+    Following are some of the main publications related to the research:
+    - [Capabilities2 for ROS2: Advanced Skill-Based Control for Human-Robot Interaction](/publications/#capabilities2-for-ros2-2025)
+    - [A Generative Partially Specified Finite State Machine Approach to Complex Behaviour Planning](/publications/#gpsfsm-2026)
+
 - id: research-engineer-2022
   year: 2022
   institution: University of Moratuwa
   title: Research Engineer
-  period: From Jan 2022 - Feb 2023
+  period: From Jan 2022 - March 2024
   summary: Developed low-level firmware and high-level control software for an unmanned ground vehicle.
   description: |
-    Worked as a Research Engineer at IntelliSense Lab, University of Moratuwa, focusing on the development of low-level firmware and high-level control software for an unmanned ground vehicle. 
+    Worked as a Research Engineer at IntelliSense Lab, University of Moratuwa, focusing on the development 
+    of low-level firmware and high-level control software for an unmanned ground vehicle. 
     Project details can be found in the [Xavier project](/projects/#xavier) section.
 
 - id: software-engineer-fabvis
   year: 2021
   institution: University of Moratuwa
   title: Software Engineer, FabVis
-  period: From Feb 2021 - Jan 2022
+  period: From Feb 2021 - Dec 2021
   summary: Designed and implemented a client system for fabric defect detection and a server system for model training.
   description: |
-    Worked as a Software Engineer at IntelliSense Lab, University of Moratuwa, focusing on the development of the client system for fabric defect detection and the server system for model training.
+    Worked as a Software Engineer at IntelliSense Lab, University of Moratuwa, focusing on the development 
+    of the client system for fabric defect detection and the server system for model training.
     [FabVis project details](/projects/#fabvis)
 
 - id: cs4352-robotics-and-automation
-  year: 2021
+  year: 2020
   institution: University of Moratuwa
-  title: CS4352 – Robotics and Automation
-  period: Aug 2020 - Feb 2021
+  title: Visiting Instructor, CS4352 – Robotics and Automation
+  period: Jul 2020 - Dec 2020
   summary: Tutorial sessions for the University of Moratuwa robotics module.
   image: /experience/content/cs4352-robotics-and-automation/cover.png
   description: |
     Conducted Tutorial sessions for the module CS4352 - Robotics and Automation as the assigned Visiting Instructor.
-    This module is offered during the 8th semester of the Computer Science and Engineering degree offered by the Department
-    of Computer Science and Engineering of the University of Moratuwa. [Practical examples repository](https://github.com/IntellisenseLab/CS4352-Practicals)
+    This module is offered during the 8th semester of the Computer Science and Engineering degree offered by the 
+    Department of Computer Science and Engineering of the University of Moratuwa. 
+    [Practical examples repository](https://github.com/IntellisenseLab/CS4352-Practicals)
 
 - id: research-assistant-fabvis
   year: 2020
@@ -37,13 +115,13 @@
   period: Feb 2020 - Jan 2021
   summary: Designed and implemented the prototype client facing control interface and the process pipeline.
   description: |
-    Worked as a Research Assistant at IntelliSense Lab, University of Moratuwa, focusing on the development of the prototype system for FabVis.
-    [FabVis project details](/projects/#fabvis)
+    Worked as a Research Assistant at IntelliSense Lab, University of Moratuwa, focusing on the development of the 
+    prototype system for FabVis. [FabVis project details](/projects/#fabvis)
 
 - id: acm-ros-introduction
   year: 2020
   institution: University of Moratuwa
-  title: ROS Introduction
+  title: Workshop on ROS Introduction
   period: Oct 2020 - Nov 2020
   summary: An online workshop series introducing ROS concepts and hands-on examples.
   image: /experience/content/acm-ros-introduction/cover.png

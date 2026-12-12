@@ -22,6 +22,7 @@
       doi={10.1109/IROS61738.2026.11776437}}
 
 - year: 2025
+  id: capabilities2-for-ros2-2025
   type: Conference paper
   title: 'Capabilities2 for ROS2: Advanced Skill-Based Control for Human-Robot Interaction'
   authors: M. Pritchard, K. Ratnayake, B. Gamage, M. Jayasuriya and D. Herath
@@ -39,6 +40,7 @@
       pages={1067-1071},
       keywords={Runtime;Databases;Operating systems;Human-robot interaction;Machine learning;Collaborative robots;Planning;Mobile robots;Robots;Interoperability;capability;interface;provider;communication;service;ROS2;API;package;skill;task;HRI},
       doi={10.1109/HRI61500.2025.10973863}}
+
 - year: 2022
   type: National patent
   title: Computer Vision Based Multi-spectral Automatic Fabric Quality Inspection Machine with Physical Color Referencing
