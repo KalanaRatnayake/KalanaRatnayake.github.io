@@ -1,9 +1,9 @@
 # How to Update This Site
 
 This repository is a static website. HTML, CSS and JavaScript are served
-directly; there is no Jekyll, Node.js or build step. The browser loads content
+directly; there is no Jekyll or Node.js build step. The browser loads content
 from YAML files in `data/` and inserts the shared navigation and footer from
-`components/layout.html`.
+`components/layout.html`. The downloadable CV PDF is generated during deployment.
 
 ## Preview locally
 
@@ -16,6 +16,20 @@ python3 -m http.server 8000
 Open <http://localhost:8000/>. A local HTTP server is required because the
 browser fetches the shared layout and YAML files; opening an HTML file directly
 does not provide a reliable preview. Stop the server with `Ctrl+C`.
+
+To preview the CV download, install the dependencies with
+`python3 -m pip install -r requirements-dev.txt` and run
+`python3 scripts/generate_cv.py`. This creates the ignored `cv.pdf` in the
+repository root. GitHub Actions regenerates it for each deployment; do not
+commit the generated PDF.
+
+The CV uses the homepage name and contact links, the first URL in
+`sitemap.xml`, and content from the biography, experience, research,
+engineering and publications YAML files. Experience and research use their
+Markdown descriptions (without images), falling back to summaries when a
+description is absent. Engineering aliases are omitted and
+private repositories are listed without links. Review the generated PDF after
+editing these sources, especially contact details and publication information.
 
 ## Repository map
 
@@ -31,6 +45,7 @@ does not provide a reliable preview. Stop the server with `Ctrl+C`.
 | `profile/` | Profile image and documents |
 | `projects/content/`, `experience/content/` | Project and teaching images and documents |
 | `tests/`, `requirements-dev.txt` | Content checks and their Python dependencies |
+| `scripts/generate_cv.py` | Generates the downloadable CV PDF |
 | `.github/workflows/deploy.yml` | GitHub Pages build and deployment |
 
 ## Fork and personalize

@@ -1,7 +1,7 @@
 # Academic website
 
 This is a static HTML, CSS and JavaScript site. No Jekyll, Node.js or build step
-is needed to preview it.
+is needed to preview it, except to generate the downloadable CV.
 
 For detailed editing, testing, forking and deployment instructions, see the
 [update guide](docs/how_to_update.md).
@@ -22,6 +22,8 @@ retain a home link if the layout cannot load. Install the test dependencies with
 The GitHub Actions workflow publishes only the static site on pushes to
 `master` or `main`. Configure GitHub Pages to use **GitHub Actions** as its
 source in the repository settings. The `develop` branch does not deploy.
+The workflow generates the CV PDF from the site content. For a local CV preview,
+install the test dependencies and run `python3 scripts/generate_cv.py`.
 
 ## License
 

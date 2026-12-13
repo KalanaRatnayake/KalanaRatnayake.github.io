@@ -1,4 +1,5 @@
 import re
+import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
@@ -7,6 +8,7 @@ from urllib.parse import unquote, urlsplit
 
 import yaml
 from markdown_it import MarkdownIt
+from scripts.generate_cv import generate_cv
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -37,11 +39,20 @@ class LinkParser(HTMLParser):
 
 
 class StaticSiteTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.cv_directory = tempfile.TemporaryDirectory()
+        cls.cv_path = Path(cls.cv_directory.name) / "cv.pdf"
+        generate_cv(ROOT, cls.cv_path)
+        cls.addClassCleanup(cls.cv_directory.cleanup)
+
     def assert_local_url_exists(self, source, url):
         parsed = urlsplit(url)
         if parsed.scheme or parsed.netloc or not parsed.path:
             return
-        if parsed.path.startswith("/"):
+        if parsed.path == "/cv.pdf":
+            target = self.cv_path
+        elif parsed.path.startswith("/"):
             target = ROOT / unquote(parsed.path.lstrip("/"))
         else:
             target = source.parent / unquote(parsed.path)
