@@ -25,6 +25,7 @@ class CVTests(unittest.TestCase):
             bio_path.write_text(yaml.safe_dump(bio, allow_unicode=True), encoding="utf-8")
             experience_path = root / "data" / "experience.yaml"
             experience = yaml.safe_load(experience_path.read_text(encoding="utf-8"))
+            experience[0]["description"] += "\n1. Client System\n   1. Exploration Module\n"
             experience[-1]["summary"] = "Fallback experience summary"
             experience_path.write_text(yaml.safe_dump(experience, allow_unicode=True), encoding="utf-8")
 
@@ -38,11 +39,13 @@ class CVTests(unittest.TestCase):
                           "Updated doctorate & research", "Senior Technical Officer",
                           "Generative Behaviour Planning with GPSFSM", "Capabilities2",
                           "A Generative Partially Specified Finite State Machine",
-                          "Created ansible playbooks", "GPSFSM combines generative planning",
+                          "Created ansible playbooks",
+                          "A ROS 2 framework combining large language models",
                           "Fallback experience summary", "1. Client System", "1. Exploration Module"):
                 with self.subTest(value=value):
                     self.assertIn(value, text)
             self.assertNotIn("![", text)
+            self.assertNotIn("GPSFSM combines generative planning", text)
             self.assertTrue(any("Research\n" in page and "Generative Behaviour Planning with GPSFSM" in page
                                 for page in pages))
 
@@ -57,7 +60,7 @@ class CVTests(unittest.TestCase):
             self.assertIn("https://doi.org/10.1109/IROS61738.2026.11776437", links)
             self.assertIn("https://github.com/CollaborativeRoboticsLab/fabric", links)
             self.assertIn("https://kalanaratnayake.github.io/engineering/#fabric", links)
-            self.assertIn("https://www.ros.org/", links)
+            self.assertIn("https://kalanaratnayake.github.io/projects/#gpsfsm-2026", links)
             self.assertNotIn("https://github.com/CollaborativeRoboticsLab/tm2_capabilities", links)
 
 

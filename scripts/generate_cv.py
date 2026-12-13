@@ -201,7 +201,12 @@ def generate_cv(root, output):
 
     heading("Research")
     for item in research:
-        detailed_entry(item, item.get("subtitle", ""), "projects")
+        entry(item["title"], item.get("subtitle", ""),
+              url=urljoin(site_url, f"/projects/#{item['id']}"))
+        blocks = description(item["summary"])
+        if blocks:
+            story[-1].keepWithNext = True
+            story.extend(blocks)
 
     heading("Engineering")
     engineering_rows = []
@@ -213,7 +218,7 @@ def generate_cv(root, output):
         detail = f"{text(metadata)} — {text(item['summary'])}" if metadata else text(item["summary"])
         engineering_rows.append([para(f"<b>{title}</b>"), para(detail)])
     if engineering_rows:
-        table = Table(engineering_rows, colWidths=[51 * mm, A4[0] - 89 * mm - 12], hAlign="LEFT")
+        table = Table(engineering_rows, colWidths=[60 * mm, A4[0] - 80 * mm - 12], hAlign="LEFT")
         table.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"),
                                    ("LEFTPADDING", (0, 0), (-1, -1), 0),
                                    ("RIGHTPADDING", (0, 0), (-1, -1), 8),
