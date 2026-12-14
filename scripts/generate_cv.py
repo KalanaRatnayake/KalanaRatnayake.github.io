@@ -169,7 +169,7 @@ def generate_cv(root, output):
         return result
 
     def detailed_entry(item, metadata, path):
-        entry(item["title"], metadata, url=urljoin(site_url, f"/{path}/#{item['id']}"))
+        entry(item["title"], details=(metadata,), url=urljoin(site_url, f"/{path}/#{item['id']}"))
         detail = item.get("description")
         blocks = description(detail) if detail and detail.strip() else [para(text(item["summary"]), "CVDetail")]
         if blocks:
@@ -192,7 +192,13 @@ def generate_cv(root, output):
             details = item.get("details", ())
             if key == "skills":
                 details = (", ".join(details),)
+            else:
+                details = (metadata, *details)
+                metadata = ""
+            start = len(story)
             entry(item["title"], metadata, details, item.get("url"))
+            if key != "skills" and details[0] and len(story) > start + 2:
+                story[start + 1].keepWithNext = True
 
     heading("Work experience")
     for item in experience:
@@ -201,7 +207,7 @@ def generate_cv(root, output):
 
     heading("Research")
     for item in research:
-        entry(item["title"], item.get("subtitle", ""),
+        entry(item["title"], details=(item.get("subtitle"),),
               url=urljoin(site_url, f"/projects/#{item['id']}"))
         blocks = description(item["summary"])
         if blocks:
@@ -213,12 +219,11 @@ def generate_cv(root, output):
     for item in engineering:
         if item.get("alias_of"):
             continue
-        metadata = " | ".join(part for part in (item.get("role"), "Private" if item.get("private") else None) if part)
         title = link(item["title"], item["url"]) if item.get("url") and not item.get("private") else text(item["title"])
-        detail = f"{text(metadata)} — {text(item['summary'])}" if metadata else text(item["summary"])
+        detail = text(item["summary"])
         engineering_rows.append([para(f"<b>{title}</b>"), para(detail)])
     if engineering_rows:
-        table = Table(engineering_rows, colWidths=[60 * mm, A4[0] - 80 * mm - 12], hAlign="LEFT")
+        table = Table(engineering_rows, colWidths=[70 * mm, "*"], hAlign="LEFT")
         table.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"),
                                    ("LEFTPADDING", (0, 0), (-1, -1), 0),
                                    ("RIGHTPADDING", (0, 0), (-1, -1), 8),
@@ -229,9 +234,9 @@ def generate_cv(root, output):
     heading("Publications")
     for item in publications:
         metadata = " | ".join(str(item[field]) for field in ("type", "year") if item.get(field))
-        details = [item["authors"], item["venue"]]
+        details = [metadata, item["authors"], item["venue"]]
         url = urljoin(site_url, item["url"]) if item.get("url") else None
-        entry(item["title"], metadata, details, url)
+        entry(item["title"], details=details, url=url)
 
     def footer(canvas, doc):
         canvas.saveState()

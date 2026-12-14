@@ -2,9 +2,11 @@ import shutil
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 import yaml
 from pypdf import PdfReader
+from reportlab.platypus import Table
 
 from scripts.generate_cv import generate_cv
 
@@ -30,10 +32,23 @@ class CVTests(unittest.TestCase):
             experience_path.write_text(yaml.safe_dump(experience, allow_unicode=True), encoding="utf-8")
 
             output = root / "cv.pdf"
-            generate_cv(root, output)
+            table_widths = []
+            original_wrap = Table.wrap
+
+            def record_wrap(table, available_width, available_height):
+                width, height = original_wrap(table, available_width, available_height)
+                table_widths.append((width, available_width))
+                return width, height
+
+            with patch.object(Table, "wrap", record_wrap):
+                generate_cv(root, output)
+            self.assertTrue(table_widths)
+            for width, available_width in table_widths:
+                self.assertLessEqual(width, available_width + 0.01)
             pdf = PdfReader(output)
             pages = [page.extract_text() for page in pdf.pages]
             text = "\n".join(pages)
+            normalized_text = " ".join(text.split())
             for value in ("Contact", "Education", "Skills", "Awards", "Leadership",
                           "Work experience", "Research", "Engineering", "Publications",
                           "Updated doctorate & research", "Senior Technical Officer",
@@ -41,11 +56,46 @@ class CVTests(unittest.TestCase):
                           "A Generative Partially Specified Finite State Machine",
                           "Created ansible playbooks",
                           "A ROS 2 framework combining large language models",
+                          "A ROS 2 behaviour planning system for coordinating capabilities through execution plans.",
+                          "Capabilities for TM2 robots.",
                           "Fallback experience summary", "1. Client System", "1. Exploration Module"):
                 with self.subTest(value=value):
-                    self.assertIn(value, text)
+                    self.assertIn(value, normalized_text)
             self.assertNotIn("![", text)
+            self.assertNotIn("Maintainer", text)
+            self.assertNotIn("Co-collaborator", text)
+            self.assertNotIn("Private —", text)
             self.assertNotIn("GPSFSM combines generative planning", text)
+            for value in (
+                "Updated doctorate & research\nUniversity of Canberra\n"
+                "Research in LLM-based generative behaviour planning for social robots.",
+                "Excellent Oral Presentation of the Session\n"
+                "5th International Conference on Robotics and Automation Sciences | 2021\n"
+                "Awarded for the paper OENS",
+                "Organiser, RoboGames\nIESL Student Chapter | 2017\n"
+                "Organized a robotics competition",
+            ):
+                with self.subTest(layout=value):
+                    self.assertIn(value, text)
+            self.assertIn(
+                "Senior Technical Officer\n"
+                "University of Canberra | Feb - May 2026\n"
+                "Worked under a casual professional contract",
+                text,
+            )
+            self.assertIn(
+                "Xavier\n"
+                "Multi-robot 3D Area Exploration\n"
+                "Multi-robot 3D area exploration and an unmanned ground vehicle for unstructured environments.",
+                text,
+            )
+            self.assertIn(
+                "OENS: An Octomap Based Exploration and Navigation System\n"
+                "Conference paper | 2021\n"
+                "K. Ratnayake, S. Sooriyaarachchi and C. Gamage\n"
+                "2021 5th International Conference on Robotics and Automation Sciences (ICRAS), pp. 230–234",
+                text,
+            )
             self.assertTrue(any("Research\n" in page and "Generative Behaviour Planning with GPSFSM" in page
                                 for page in pages))
 

@@ -25,11 +25,17 @@ commit the generated PDF.
 
 The CV uses the homepage name and contact links, the first URL in
 `sitemap.xml`, and content from the biography, experience, research,
-engineering and publications YAML files. Experience uses its Markdown
-descriptions (without images), falling back to summaries when a description
-is absent. Research uses summaries. Engineering aliases are omitted and
-private repositories are listed without links. Review the generated PDF after
-editing these sources, especially contact details and publication information.
+engineering and publications YAML files. Education, awards, and leadership
+show the title, organization and period, and details on separate lines.
+Experience shows the title and
+institution and period on separate lines, followed by its Markdown description
+(without images), falling back to the summary when a description is absent.
+Research shows the title, subtitle, and summary on separate lines.
+Engineering aliases and role labels are
+omitted, and private repositories are listed without links. Publications show
+the title, type and year, authors, and venue on separate lines. Review the
+generated PDF after editing these sources, especially contact details and
+publication information.
 
 ## Repository map
 
